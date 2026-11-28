@@ -699,13 +699,16 @@ a.btn[href$="contact-en.html"]:hover {
   color: var(--orange);
 }
 .contact-form {
+  position: relative;
   background: #fff;
+  border: 1px solid rgba(19, 63, 104, 0.1);
+  border-top: 4px solid var(--orange);
   border-radius: var(--radius);
-  padding: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
-  box-shadow: 0 12px 30px rgba(20, 112, 180, 0.1);
+  box-shadow: 0 22px 55px rgba(20, 66, 104, 0.12);
 }
 .contact-form input,
 .contact-form select,
@@ -737,9 +740,289 @@ a.btn[href$="contact-en.html"]:hover {
 .contact-form button {
   align-self: flex-start;
 }
+
+.form-intro {
+  margin: -0.35rem 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.form-services {
+  width: 100%;
+  min-width: 0;
+  margin: 0.25rem 0 0.4rem;
+  padding: 0;
+  border: 0;
+}
+
+.form-services-legend {
+  padding: 0;
+  color: var(--navy);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.form-services-help {
+  margin: 0.35rem 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.5;
+}
+
+.form-services-dropdown {
+  margin-bottom: 0.85rem;
+  border: 1px solid #d5dfeb;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.form-services-summary {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  color: var(--navy);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.form-services-summary::-webkit-details-marker {
+  display: none;
+}
+
+.form-services-summary::after {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex: 0 0 0.55rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+  transition: transform 0.18s ease;
+}
+
+.form-services-dropdown[open] .form-services-summary::after {
+  transform: rotate(225deg);
+}
+
+.form-services-summary:focus-visible {
+  outline: 3px solid rgba(20, 112, 180, 0.28);
+  outline-offset: -3px;
+}
+
+.form-services-count {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.form-services-dropdown .form-service-grid {
+  max-height: 32rem;
+  overflow-y: auto;
+  padding: 0 0.75rem 0.75rem;
+  overscroll-behavior: contain;
+}
+
+.form-service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.form-service-option {
+  display: block;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.form-service-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.form-service-card {
+  display: flex;
+  min-height: 78px;
+  align-items: flex-start;
+  gap: 0.65rem;
+  box-sizing: border-box;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  background: #fbfcfe;
+  transition:
+    border-color 0.18s ease,
+    background 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.form-service-option:hover .form-service-card {
+  border-color: #b7c8dc;
+  transform: translateY(-1px);
+}
+
+.form-service-option input:checked + .form-service-card {
+  border-color: var(--orange);
+  background: #fff8ec;
+  box-shadow: 0 0 0 2px rgba(245, 166, 35, 0.12);
+}
+
+.form-service-option input:focus-visible + .form-service-card {
+  outline: 3px solid rgba(20, 112, 180, 0.28);
+  outline-offset: 2px;
+}
+
+.form-service-icon {
+  display: grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 10px;
+  background: #eef4fa;
+  font-size: 1.08rem;
+}
+
+.form-service-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.form-service-copy strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.form-service-copy small {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+.form-service-check {
+  display: grid;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  margin-top: 0.05rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.form-service-option input:checked + .form-service-card .form-service-check {
+  border-color: var(--orange);
+  background: var(--orange);
+}
+
+.form-service-option input:checked + .form-service-card .form-service-check::before {
+  content: "✓";
+}
+
+.form-service-other {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+.form-service-other label {
+  color: var(--navy);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.form-service-other input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d7dfeb;
+  border-radius: 12px;
+  color: var(--navy);
+  font: inherit;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+.form-consents {
+  display: grid;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.form-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  box-sizing: border-box;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #e3eaf1;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #45566b;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.form-consent input[type="checkbox"] {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0.12rem 0 0;
+  border-radius: 5px;
+  accent-color: var(--orange);
+}
+
+.form-consent a {
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.form-consent small {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.form-consent-optional {
+  background: #fffaf1;
+  border-color: #f2dfbd;
+}
 .form-ok {
   color: #2e8b57;
   font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .form-service-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ---- Animations au scroll ---- */
@@ -1116,6 +1399,16 @@ a.btn[href$="contact-en.html"]:hover {
   font-size: 1.15rem;
   color: var(--navy);
   margin: 1.8rem 0 0.5rem;
+}
+.legal .legal-draft-note {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid #f1d49d;
+  border-left: 4px solid var(--orange);
+  border-radius: 12px;
+  background: #fff8ec;
+  color: #684715;
+  line-height: 1.6;
 }
 .legal p,
 .legal li {
@@ -2286,25 +2579,59 @@ img {
 
 /* Bouton d'ouverture */
 .nafi-toggle {
-  width: 58px;
-  height: 58px;
+  position: relative;
+  isolation: isolate;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   border: none;
-  background: linear-gradient(140deg, var(--blue), var(--navy));
+  background: #15803d;
   color: #fff;
   font-size: 1.6rem;
   cursor: pointer;
   display: grid;
   place-items: center;
-  box-shadow: 0 10px 24px rgba(20, 112, 180, 0.35);
-  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.35);
+  animation: nafiPulse 2.6s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease;
+}
+.nafi-toggle::before {
+  position: absolute;
+  z-index: -1;
+  inset: -4px;
+  border: 2px solid rgba(21, 128, 61, 0.55);
+  border-radius: 50%;
+  content: "";
+  animation: nafiPulseRing 2.6s ease-out infinite;
+  pointer-events: none;
 }
 .nafi-toggle:hover {
+  background: #166534;
   transform: scale(1.1);
-  box-shadow: 0 14px 30px rgba(20, 112, 180, 0.45);
+  animation-play-state: paused;
 }
 .nafi-toggle.hidden {
   display: none;
+}
+@keyframes nafiPulse {
+  0%,
+  100% {
+    box-shadow: 0 10px 24px rgba(21, 128, 61, 0.35);
+  }
+  50% {
+    box-shadow: 0 12px 30px rgba(21, 128, 61, 0.55);
+  }
+}
+@keyframes nafiPulseRing {
+  0% {
+    opacity: 0.7;
+    transform: scale(0.85);
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
 }
 
 /* Panneau — masqué par défaut via [hidden] (ne jamais forcer display:flex sans condition) */
@@ -2513,7 +2840,6 @@ img {
     width: 48px;
     height: 48px;
   }
-  #nafiWidget,
   .nafi-widget {
     display: none !important;
   }
@@ -2532,6 +2858,10 @@ img {
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .nafi-panel {
+    animation: none;
+  }
+  .nafi-toggle,
+  .nafi-toggle::before {
     animation: none;
   }
   .nafi-toggle:hover {

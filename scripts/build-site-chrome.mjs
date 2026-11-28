@@ -242,16 +242,16 @@ function renderFooter(isEnglish) {
       <div class="site-footer-inner">
         <section class="site-footer-brand" aria-label="${isEnglish ? "About Einstein Services" : "À propos d'Einstein Services"}">
           <a class="site-footer-logo" href="${homePage}">
-            <img src="img/logo-light.svg" alt="Einstein Services" />
+            <img src="img/logo.svg" alt="Einstein Services" />
           </a>
           <p>${isEnglish
             ? "Einstein Services supports students with international study plans, from choosing a course to preparing for departure."
             : "Einstein Services accompagne les étudiants dans leurs projets d'études à l'étranger, de l'orientation aux démarches avant le départ."}</p>
           <div class="site-footer-socials" aria-label="${isEnglish ? "Follow us" : "Suivez-nous"}">
-            <a href="https://www.facebook.com/einsteinservicesvoyages1" target="_blank" rel="noopener noreferrer">Facebook</a>
-            <a href="https://www.instagram.com/einsteinservices360/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.linkedin.com/company/einsteinservices" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.tiktok.com/@einsteinservices1" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.facebook.com/einsteinservicesvoyages1" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img src="img/facebook.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.instagram.com/einsteinservices360/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="img/instagram.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.linkedin.com/company/einsteinservices" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="img/linkedin.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.tiktok.com/@einsteinservices1" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="img/tiktok.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
           </div>
         </section>
         <section class="site-footer-column">
@@ -276,14 +276,91 @@ ${quickLinks}
           <h2>${isEnglish ? "Legal" : "Informations légales"}</h2>
           <ul>
             <li><a href="${isEnglish ? "mentions-legales-en.html" : "mentions-legales.html"}">${isEnglish ? "Legal notice" : "Mentions légales"}</a></li>
+            <li><a href="${isEnglish ? "conditions-generales-en.html" : "conditions-generales.html"}">${isEnglish ? "Terms and Conditions" : "Conditions générales"}</a></li>
             <li><a href="${isEnglish ? "politique-confidentialite-en.html" : "politique-confidentialite.html"}">${isEnglish ? "Privacy policy" : "Politique de confidentialité"}</a></li>
           </ul>
         </section>
       </div>
       <div class="site-footer-bottom">
         <p>© ${new Date().getFullYear()} Einstein Services. ${isEnglish ? "All rights reserved." : "Tous droits réservés."}</p>
+        <p>${isEnglish
+          ? "Conception and maintenance: ABF Digital Services"
+          : "Conception et maintenance : ABF Digital Services"}</p>
       </div>
     </footer>`;
+}
+
+function renderSiteIntro(isEnglish) {
+  const label = isEnglish ? "Loading Einstein Services" : "Chargement d'Einstein Services";
+  const message = isEnglish
+    ? "Your journey starts here"
+    : "Votre voyage commence ici";
+
+  return `<!-- site-intro:start -->
+    <div class="site-intro" id="siteIntro" role="status" aria-label="${label}">
+      <img class="site-intro-logo" src="img/logo-light.svg" alt="Einstein Services" />
+      <div class="site-intro-scene" aria-hidden="true">
+        <div class="site-intro-globe">
+          <img src="img/real-world-globe.svg" alt="" />
+        </div>
+        <div class="site-intro-orbit">
+          <span class="site-intro-plane">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M5 34.5 58 8 39 57l-8-17-13 9 2-16z" />
+              <path class="site-intro-plane-window" d="m20 33 25-15-17 22z" />
+            </svg>
+            <img src="img/flags/sn.svg" alt="" />
+          </span>
+        </div>
+      </div>
+      <p class="site-intro-message">${message}</p>
+      <div class="site-intro-progress" aria-hidden="true"><span></span></div>
+    </div>
+    <!-- site-intro:end -->`;
+}
+
+function addSiteIntro(html, isEnglish) {
+  const cleanHtml = html
+    .replace(/^[ \t]*<!-- site-intro-head:start -->[\s\S]*?<!-- site-intro-head:end -->\r?\n?/gm, "")
+    .replace(/^[ \t]*<!-- site-intro:start -->[\s\S]*?<!-- site-intro:end -->\r?\n?/gm, "")
+    .replace(/^[ \t]*<!-- site-intro-script:start -->[\s\S]*?<!-- site-intro-script:end -->\r?\n?/gm, "");
+  const headBootstrap = `    <!-- site-intro-head:start -->
+    <script>
+      try {
+        if (!sessionStorage.getItem("einstein-intro-seen")) {
+          sessionStorage.setItem("einstein-intro-seen", "1");
+          document.documentElement.classList.add("site-intro-pending");
+        }
+      } catch {
+        document.documentElement.classList.add("site-intro-pending");
+      }
+    </script>
+    <!-- site-intro-head:end -->
+`;
+  const withBootstrap = cleanHtml.replace("</head>", `${headBootstrap}  </head>`);
+  const withLoader = withBootstrap.replace(
+    /(<body\b[^>]*>)/i,
+    `$1\n${renderSiteIntro(isEnglish)}`,
+  );
+  return withLoader.replace(
+    /<\/body>/i,
+    `    <!-- site-intro-script:start -->
+    <script src="js/site-intro.js" defer></script>
+    <!-- site-intro-script:end -->
+  </body>`,
+  )
+    .replace(
+      /(href="css\/site-header\.css)(?:\?v=[^"]*)?"/g,
+      '$1?v=20261128-0014"',
+    )
+    .replace(
+      /(src="js\/site-header\.js)(?:\?v=[^"]*)?"/g,
+      '$1?v=20261128-0003"',
+    )
+    .replace(
+      /(src="js\/chatbot\.js)(?:\?v=[^"]*)?"/g,
+      '$1?v=20261128-0002"',
+    );
 }
 
 async function main() {
@@ -323,6 +400,7 @@ async function main() {
         replacement.value +
         updated.slice(replacement.end);
     }
+    updated = addSiteIntro(updated, isEnglish);
     changes.push({ filePath, fileName, original, updated });
   }
 

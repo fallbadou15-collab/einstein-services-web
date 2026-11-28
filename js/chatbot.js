@@ -17,28 +17,6 @@ const NAFI_LINK_LABELS = {
   "contact.html": NAFI_IS_ENGLISH ? "Open the contact page" : "Ouvrir la page contact",
 };
 
-if (
-  !document.body.hasAttribute("data-no-floating-whatsapp") &&
-  !document.querySelector(".u-whatsapp, .site-whatsapp")
-) {
-  const whatsappLink = document.createElement("a");
-  whatsappLink.className = "site-whatsapp";
-  whatsappLink.href =
-    NAFI_IS_ENGLISH
-      ? "https://wa.me/221787927373?text=Hello%20Einstein%20Services%2C%20I%20would%20like%20some%20information"
-      : "https://wa.me/221787927373?text=Bonjour%20Einstein%20Services%2C%20je%20souhaite%20des%20informations";
-  whatsappLink.target = "_blank";
-  whatsappLink.rel = "noopener";
-  whatsappLink.setAttribute(
-    "aria-label",
-    NAFI_IS_ENGLISH
-      ? "Contact Einstein Services on WhatsApp"
-      : "Contacter Einstein Services sur WhatsApp",
-  );
-  whatsappLink.innerHTML = "<span aria-hidden=\"true\">WA</span>";
-  document.body.appendChild(whatsappLink);
-}
-
 const siteFooter =
   document.querySelector(".u-footer") ||
   document.querySelector("footer.footer") ||

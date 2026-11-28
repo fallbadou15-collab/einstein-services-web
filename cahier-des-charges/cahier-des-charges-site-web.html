@@ -1,0 +1,825 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Cahier des charges — ABF Digital Services</title><style>@page{size:A4;margin:18mm 16mm}body{font-family:Arial,sans-serif;color:#1c2b3a;font-size:10.5pt;line-height:1.45}h1{color:#14568a;font-size:24pt}h2{color:#14568a;font-size:16pt;border-bottom:1px solid #d6dde5;padding-bottom:5pt;margin-top:20pt}h3{color:#2070b4;font-size:12.5pt}table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:8pt 0 12pt}th{background:#14568a;color:white}th,td{border:1px solid #cbd5df;padding:5pt;vertical-align:top}tr:nth-child(even) td{background:#f5f8fb}blockquote{background:#fff5e6;border-left:4px solid #f59000;padding:8pt 10pt}code{background:#edf2f7;padding:1px 3px}</style></head><body><h1>Cahier des charges — mission de l’agence web</h1>
+<p><strong>Prestataire : ABF Digital Services</strong></p>
+<h2>Einstein Services — site institutionnel et d’accompagnement</h2>
+<table><thead><tr>
+<th>Information</th>
+<th>Détail</th>
+</tr></thead><tbody>
+<tr>
+<td>Client</td>
+<td>Einstein Services, Yoff, Dakar, Sénégal</td>
+</tr>
+<tr>
+<td>Prestataire</td>
+<td>ABF Digital Services</td>
+</tr>
+<tr>
+<td>Objet</td>
+<td>Prestations attendues, étapes, livrables, validation et évolutions du site existant</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>2.0</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>28 novembre 2026</td>
+</tr>
+<tr>
+<td>Statut</td>
+<td>Base de travail à valider et à joindre au devis/contrat de l’agence</td>
+</tr>
+<tr>
+<td>Base de rédaction</td>
+<td>Revue des pages, scripts et documents disponibles dans le dépôt du site</td>
+</tr>
+</tbody></table>
+<blockquote>Les mentions <strong>À valider par l’agence</strong> désignent des décisions ou informations que le prestataire ne doit pas inventer. Les montants, calendriers, critères d’admission, informations légales et engagements de partenaires doivent être confirmés avant publication.</blockquote>
+<h2>1. Objet et contexte</h2>
+<p>Ce document précise les travaux, étapes, livrables, validations et modalités de modification après livraison. Il contient une estimation de facturation indicative calculée pour le périmètre décrit. Le prestataire doit confirmer le prix final, le calendrier, les taxes applicables, la durée de garantie, les modalités de paiement et les conditions de maintenance dans son devis avant de le transmettre au client.</p>
+<p>Le site existe déjà. Le mandat de base consiste donc à <strong>auditer, corriger, harmoniser, compléter, tester et livrer l’existant</strong>. Toute fonction qui nécessite une nouvelle infrastructure ou qui n’est pas clairement incluse au devis doit être décrite, chiffrée et approuvée séparément avant le début des travaux.</p>
+<h3>Objectifs</h3>
+<ol>
+<li>Présenter clairement l’agence, ses services, ses partenaires et ses destinations.</li>
+<li>Transformer les visites en demandes de contact qualifiées et faciles à traiter par l’équipe.</li>
+<li>Rendre les informations publiées fiables, datées et maintenables.</li>
+<li>Offrir une expérience cohérente, rapide, accessible et utilisable sur téléphone.</li>
+<li>Protéger les visiteurs et leurs données, et clarifier les limites des tests et conseils en ligne.</li>
+<li>Préparer une évolution vers un outil d’administration ou un espace client sans la confondre avec le site statique actuellement déployé.</li>
+</ol>
+<h2>2. Périmètre du mandat</h2>
+<h3>Inclus dans la reprise prioritaire</h3>
+<ul>
+<li>Audit de toutes les pages du site et de leurs versions anglaises.</li>
+<li>Harmonisation de l’identité visuelle, des menus, pieds de page, coordonnées et appels à l’action.</li>
+<li>Révision des contenus incomplets, périmés, contradictoires ou laissés en attente.</li>
+<li>Vérification des formulaires, questionnaires, liens WhatsApp, navigation, langue et liens internes.</li>
+<li>Mise à jour des pages légales et des informations de confidentialité, après validation par le client.</li>
+<li>Contrôle technique, référencement naturel, accessibilité, affichage mobile et mise en production.</li>
+<li>Documentation de livraison et formation courte à la mise à jour des contenus statiques.</li>
+</ul>
+<h3>Évolutions à chiffrer à part</h3>
+<ul>
+<li>Système de gestion de contenu (CMS) et interface d’administration.</li>
+<li>Réception des formulaires sur un serveur, gestion commerciale/CRM, courriels automatiques.</li>
+<li>Prise de rendez-vous avec calendrier connecté.</li>
+<li>Gestion de comptes, dépôt de documents ou espace sécurisé de suivi étudiant.</li>
+<li>Gestion de catalogue en base de données et publication autonome par le client.</li>
+<li>Chatbot connecté à des services externes ou à une base de connaissances administrable.</li>
+</ul>
+<p>Ces évolutions ne doivent pas être présentées comme déjà incluses dans un site HTML statique. Leur coût, hébergement, maintenance, traitement des données et niveau de sécurité doivent être précisés dans une proposition séparée.</p>
+<h2>3. Constat de départ</h2>
+<p>Les éléments ci-dessous sont des constats de la revue du dépôt, et non une certification du site actuellement en ligne.</p>
+<table><thead><tr>
+<th>Domaine</th>
+<th>État observé</th>
+<th>Conséquence / travail demandé</th>
+</tr></thead><tbody>
+<tr>
+<td>Architecture</td>
+<td>Site essentiellement constitué de pages HTML, CSS et JavaScript statiques ; publication configurée comme site statique.</td>
+<td>Documenter ce qui peut être modifié dans la version actuelle et chiffrer séparément toute fonction serveur.</td>
+</tr>
+<tr>
+<td>Contenus</td>
+<td>Plusieurs pages existent déjà : agence, services, dix fiches de services, destinations, établissements, formations, tarifs, guides, actualités, témoignages, AVI, contact et questionnaires.</td>
+<td>Éviter une refonte inutile ; faire l’inventaire et garder les contenus validés.</td>
+</tr>
+<tr>
+<td>Coordonnées et domaine</td>
+<td>Le code emploie <code>einstein-services.com</code> et <code>contact@einstein-services.com</code>, alors que le document de cadrage antérieur mentionne <code>einsteinservicesvoyages.com</code> et une autre adresse.</td>
+<td>Faire confirmer le domaine officiel, les adresses e-mail, les téléphones et les liens officiels avant harmonisation.</td>
+</tr>
+<tr>
+<td>Navigation</td>
+<td>Plusieurs modèles de navigation et de pied de page coexistent. Certaines pages ont une présentation différente des pages principales.</td>
+<td>Définir un modèle commun et vérifier chaque lien et chaque menu mobile.</td>
+</tr>
+<tr>
+<td>Français / anglais</td>
+<td>Plusieurs pages sont traduites, mais le niveau de complétude et la correspondance des contenus doivent être vérifiés page par page.</td>
+<td>Livrer un tableau de correspondance FR/EN et ne pas afficher de lien anglais vers une page absente ou non traduite.</td>
+</tr>
+<tr>
+<td>Formulaires</td>
+<td>Les formulaires observés préparent principalement un message WhatsApp ; l’utilisateur doit encore l’envoyer. Le site statique ne montre pas de réception centralisée des demandes.</td>
+<td>Rendre le fonctionnement explicite, tester le passage vers WhatsApp et faire valider si une réception par e-mail ou CRM est requise.</td>
+</tr>
+<tr>
+<td>Test d’orientation</td>
+<td>Le résultat actuel est un récapitulatif des réponses à transmettre à un conseiller, et non une recommandation calculée à partir d’un catalogue.</td>
+<td>Présenter ce résultat honnêtement ou faire concevoir et valider une véritable méthode de recommandation.</td>
+</tr>
+<tr>
+<td>Test d’éligibilité</td>
+<td>Des critères et des repères datés sont affichés ; les conditions varient selon le pays et certaines valeurs restent à confirmer.</td>
+<td>Faire valider les règles, les sources et la date de révision par pays ; afficher un avertissement clair.</td>
+</tr>
+<tr>
+<td>Chatbot Nafi</td>
+<td>Un moteur de réponses prédéfinies par mots-clés est présent. Les réponses et liens doivent être contrôlés. Aucun espace d’administration des conversations n’est établi par le site statique.</td>
+<td>Mettre à jour et tester les réponses ; ne pas promettre un enregistrement ni une intelligence conversationnelle non réalisés.</td>
+</tr>
+<tr>
+<td>Informations à compléter</td>
+<td>Des pages affichent encore « à confirmer », « à préciser » ou des listes non finalisées, notamment sur certains services, documents, tarifs et calendrier.</td>
+<td>Remplacer ces mentions par une information validée ou retirer la promesse concernée avant mise en production.</td>
+</tr>
+<tr>
+<td>Mentions légales et confidentialité</td>
+<td>Les pages existantes indiquent encore que certaines informations doivent être complétées ou validées.</td>
+<td>Obtenir les informations du client et faire relire les textes par un conseil compétent avant publication.</td>
+</tr>
+<tr>
+<td>Actualités et documents</td>
+<td>Des pages éditoriales et des copies de pages figurent dans le dépôt, en plus des pages principales.</td>
+<td>Déterminer les pages de référence, éviter les doublons indexables et vérifier les liens des brochures et documents.</td>
+</tr>
+</tbody></table>
+<h2>4. Publics et parcours prioritaires</h2>
+<h3>Publics</h3>
+<ul>
+<li>Lycéens, bacheliers et étudiants sénégalais ou ouest-africains.</li>
+<li>Parents et responsables financiers souhaitant comprendre les démarches, coûts et risques.</li>
+<li>Étudiants déjà engagés dans un parcours d’admission.</li>
+<li>Personnes recherchant des services de visa, billetterie, hébergement, hôtel ou assurance.</li>
+<li>Établissements et partenaires souhaitant contacter l’agence.</li>
+</ul>
+<h3>Parcours à rendre simples</h3>
+<ol>
+<li><strong>Découvrir l’agence</strong> → comprendre son rôle, son équipe, ses références et ses coordonnées.</li>
+<li><strong>Explorer un projet d’études</strong> → choisir une destination → lire les étapes, documents et échéances → contacter un conseiller.</li>
+<li><strong>Comparer les services et frais</strong> → distinguer honoraires de l’agence et frais officiels → demander un devis.</li>
+<li><strong>Préparer son profil</strong> → utiliser un questionnaire clairement présenté comme indicatif → choisir de transmettre soi-même ses réponses.</li>
+<li><strong>Trouver une formation ou un établissement</strong> → consulter des informations validées → demander un accompagnement.</li>
+<li><strong>Contacter l’équipe</strong> → choisir le téléphone, e-mail, WhatsApp ou le rendez-vous, avec des attentes de réponse clairement annoncées.</li>
+</ol>
+<h2>5. Arborescence et règles éditoriales</h2>
+<p>Le prestataire dressera un inventaire exhaustif des URL avant toute suppression ou redirection. L’arborescence cible doit au minimum couvrir :</p>
+<ul>
+<li>Accueil et présentation de l’agence.</li>
+<li>Services et fiches détaillées : orientation, admissions, visa, financement/AVI, logement, billetterie, hôtels, assurance, incubation et accueil à l’arrivée.</li>
+<li>Destinations et fiches pays.</li>
+<li>Établissements et formations.</li>
+<li>Tarifs et frais officiels.</li>
+<li>Test d’orientation et test d’éligibilité.</li>
+<li>Partenaires et témoignages.</li>
+<li>Actualités, blog et guides — l’agence devra confirmer s’il s’agit d’une seule rubrique éditoriale ou de rubriques distinctes.</li>
+<li>Contact et prise de rendez-vous.</li>
+<li>Mentions légales et politique de confidentialité ; politique de cookies si des traceurs soumis à consentement sont utilisés.</li>
+</ul>
+<h3>Règles de contenu</h3>
+<ul>
+<li>Une page doit avoir un objectif principal et un appel à l’action cohérent.</li>
+<li>Pour chaque service : description, public visé, périmètre exact de l’accompagnement, étapes, liste de documents, limites, questions fréquentes et contact.</li>
+<li>Pour chaque destination : procédure, critères, calendrier, coûts, documents, liens officiels et date de dernière vérification.</li>
+<li>Distinguer visuellement et dans le texte <strong>les honoraires Einstein Services</strong> des <strong>frais fixés par des organismes tiers</strong>.</li>
+<li>Tout prix, quota, date, chiffre de réussite, nom de partenaire, avis client ou logo doit être justifié et approuvé par le client.</li>
+<li>Utiliser un avertissement daté pour les informations susceptibles d’évoluer ; prévoir qui les vérifie et à quelle fréquence.</li>
+<li>Ne pas publier de documents administratifs privés, de numéros d’immatriculation ou d’informations confidentielles contraires aux consignes de l’agence.</li>
+<li>Corriger les erreurs de langue, doublons, liens provisoires, texte de démonstration et formulations susceptibles de garantir une admission, un visa ou un financement.</li>
+</ul>
+<h2>6. Exigences fonctionnelles</h2>
+<h3>6.1 Navigation et cohérence globale</h3>
+<ul>
+<li>Mettre en place un même modèle d’en-tête, de navigation et de pied de page sur <strong>toutes les pages incluses dans le mandat</strong>, en français comme en anglais. Aucune page ne doit être oubliée ou se retrouver sans pied de page.</li>
+<li>Faire valider par le client la liste des rubriques, libellés, liens et coordonnées avant l’intégration.</li>
+<li>Centraliser ces éléments dans un gabarit partagé, une inclusion commune ou une solution équivalente présentée au client, afin qu’une correction puisse être répercutée de façon cohérente sur tout le site.</li>
+<li>Conserver le contenu propre à chaque page et son affichage. Ne pas remplacer globalement les éléments de pages par une manipulation qui masque, supprime ou déplace du contenu.</li>
+<li>Vérifier visuellement et fonctionnellement le menu et le pied de page sur chaque modèle de page, sur ordinateur et téléphone. La recette doit confirmer qu’ils restent visibles, complets, cohérents et sans chevauchement avec le contenu.</li>
+<li>Le menu mobile doit s’ouvrir, se fermer au clavier et au toucher, annoncer son état et ne masquer aucun contenu utile.</li>
+<li>Chaque page doit indiquer clairement la langue et proposer une version traduite uniquement si elle existe.</li>
+<li>Les liens de navigation, logos, boutons, numéros de téléphone, adresses e-mail, réseaux sociaux et liens de téléchargement doivent fonctionner.</li>
+<li>Les appels à l’action doivent conduire à une page ou une action identifiable ; aucune destination vide ou factice.</li>
+<li>Éviter les scripts partagés qui supposent la présence d’éléments absents sur certaines pages.</li>
+</ul>
+<h3>6.2 Contact et demandes</h3>
+<ul>
+<li>Le client valide les coordonnées à utiliser, le numéro WhatsApp principal, les boîtes de réception et les plages de réponse.</li>
+<li>Les formulaires indiquent les champs obligatoires, leur finalité et la suite donnée après validation.</li>
+<li>Contrôler les formats de courriel et de téléphone, la validation des champs et les erreurs compréhensibles.</li>
+<li>Si WhatsApp reste le canal d’envoi : expliquer que le visiteur doit confirmer l’envoi dans WhatsApp ; ouvrir un message correctement encodé sans prétendre que la demande a déjà été reçue.</li>
+<li>Si le client exige une transmission automatique ou un historique des prospects : fournir une solution serveur/CRM chiffrée et documentée, avec anti-spam, contrôle des accès, durée de conservation et procédure en cas d’échec.</li>
+<li>Après un envoi ou une redirection, afficher un état exact : « message préparé », « WhatsApp ouvert » ou « demande reçue », selon ce qui s’est réellement produit.</li>
+<li>Le calendrier de rendez-vous ne sera intégré qu’après choix de l’outil, des disponibilités, des fuseaux horaires et des modalités de confirmation.</li>
+</ul>
+<h3>6.3 Tests en ligne</h3>
+<ul>
+<li>Le test d’orientation doit soit rester un formulaire de préparation de rendez-vous/récapitulatif, soit fournir des recommandations selon une méthode documentée et validée. Ne pas présenter un simple résumé comme un résultat personnalisé.</li>
+<li>Le test d’éligibilité doit préciser la destination évaluée, la date de validité, les critères, les limites, la source de référence et le caractère indicatif du résultat.</li>
+<li>Ajouter une mention visible : <strong>« Résultat indicatif uniquement. Il ne constitue ni une décision officielle ni une garantie d’admission, de visa ou de financement. Vérifiez les critères auprès des organismes compétents et d’un conseiller. »</strong></li>
+<li>Toute grille de notation, seuil, règle d’éligibilité ou estimation financière doit être fournie et signée/validée par l’agence avant programmation.</li>
+<li>Les réponses ne doivent pas être conservées ni transmises à l’insu de l’utilisateur. Si une transmission est proposée, en expliquer le destinataire et demander une action explicite.</li>
+<li>Le résultat doit rester lisible sur mobile et être utilisable au clavier et avec un lecteur d’écran.</li>
+</ul>
+<h3>6.4 Formations, établissements, destinations et actualités</h3>
+<ul>
+<li>L’agence fournit les données de référence, leurs sources, droits d’utilisation et fréquence de mise à jour.</li>
+<li>Chaque fiche de formation/établissement indique les critères qui sont confirmés par la source et ceux qui doivent être vérifiés auprès de l’établissement.</li>
+<li>Les filtres et recherches doivent fonctionner, afficher un état « aucun résultat » et être utilisables sur téléphone.</li>
+<li>Les informations périmées doivent être archivées ou signalées comme historiques, pas laissées comme actuelles.</li>
+<li>Les actualités et guides affichent l’auteur ou l’organisme source, la date de publication et la date de vérification lorsque nécessaire.</li>
+<li>Si les mises à jour autonomes sont exigées, chiffrer et proposer un CMS ; ne pas présenter la modification manuelle des fichiers comme une administration en ligne.</li>
+</ul>
+<h3>6.5 Chatbot Nafi</h3>
+<ul>
+<li>Maintenir une distinction claire entre assistant automatisé et conseiller humain.</li>
+<li>Vérifier les réponses FR/EN, les liens, les numéros et les informations de procédure.</li>
+<li>Le chatbot ne publie aucun tarif si telle est la règle commerciale convenue ; il dirige vers l’équipe.</li>
+<li>Il ne demande pas de passeport, de relevés bancaires ni d’autres documents sensibles dans la conversation.</li>
+<li>Les messages ne sont enregistrés que si un stockage et une information de confidentialité explicites sont mis en place.</li>
+<li>Les demandes hors périmètre, incertaines ou urgentes sont dirigées vers un conseiller.</li>
+<li>Toute connexion à une IA externe, à un CRM ou à une base de connaissances est une évolution distincte, avec estimation des coûts, des transferts de données et des risques.</li>
+</ul>
+<h2>7. Design, ergonomie et accessibilité</h2>
+<ul>
+<li>Respecter l’identité visuelle officielle : logo, couleurs, polices, illustrations et ton de marque fournis par l’agence.</li>
+<li>Harmoniser les composants et styles aujourd’hui différents entre les pages principales et certaines pages éditoriales.</li>
+<li>Concevoir en priorité pour les mobiles, puis vérifier les tablettes et ordinateurs.</li>
+<li>Tester les largeurs de référence : 360 px, 390 px, 768 px, 1024 px et 1440 px, ainsi que l’agrandissement du texte.</li>
+<li>Prévoir des contrastes suffisants, des textes alternatifs utiles, des titres hiérarchisés, des libellés de formulaires, un focus clavier visible et une navigation sans souris.</li>
+<li>Respecter les préférences de réduction des animations ; éviter les effets qui empêchent la lecture ou la navigation.</li>
+<li>Cible d’accessibilité : WCAG 2.2 niveau AA, avec rapport des non-conformités détectées et corrections incluses dans le périmètre convenu.</li>
+<li>Les images doivent être optimisées, dimensionnées, compressées et accompagnées de textes alternatifs adaptés. Utiliser uniquement des ressources possédées, autorisées ou correctement licenciées.</li>
+</ul>
+<h2>8. Exigences techniques et qualité</h2>
+<h3>Compatibilité et performance</h3>
+<ul>
+<li>Tester les versions récentes de Chrome, Edge, Firefox et Safari, ainsi que les navigateurs mobiles Android et iOS.</li>
+<li>Vérifier les pages sur une connexion mobile ordinaire et optimiser les images, polices, scripts et feuilles de style.</li>
+<li>Objectifs indicatifs Core Web Vitals sur les pages représentatives : LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1. Les résultats réels dépendent de l’hébergement et des outils tiers.</li>
+<li>Éviter les dépendances externes non nécessaires ; maintenir une solution de repli lisible si un service tiers ne charge pas.</li>
+<li>Tester les erreurs JavaScript, ressources manquantes, liens cassés, formulaires, ancres, téléchargement des brochures et chemins FR/EN.</li>
+</ul>
+<h3>Hébergement, sécurité et sauvegardes</h3>
+<ul>
+<li>Confirmer le domaine et l’hébergeur réellement utilisés, puis vérifier HTTPS, certificat, redirections et renouvellement.</li>
+<li>Le prestataire remet une liste des services tiers, scripts externes et bibliothèques chargés par le site.</li>
+<li>Réduire les scripts tiers et appliquer les en-têtes HTTP appropriés lorsque la configuration de l’hébergeur le permet.</li>
+<li>Protéger l’accès aux dépôts, comptes d’hébergement, DNS et outils de mesure ; utiliser des comptes nominatifs et l’authentification multifacteur lorsqu’elle est disponible.</li>
+<li>Mettre en place et documenter la sauvegarde des sources, fichiers et configurations ainsi que la procédure de restauration.</li>
+<li>Les formulaires destinés à recueillir des données personnelles ne doivent pas être connectés à un stockage non chiffré ou accessible publiquement.</li>
+<li>Si un espace client ou un dépôt de pièces est commandé : définir authentification, autorisations, journalisation, chiffrement, conservation, suppression, sauvegarde et gestion des incidents avant développement.</li>
+<li>La conformité juridique et la sécurité d’un service externe sont à confirmer contractuellement ; une page HTTPS seule ne suffit pas à démontrer la sécurité ou la conformité.</li>
+</ul>
+<h2>9. Référencement et mesure</h2>
+<ul>
+<li>Choisir une seule origine officielle (domaine et variante avec/sans <code>www</code>) et rediriger proprement les variantes.</li>
+<li>Vérifier les balises title, descriptions, URL canoniques, titres H1, liens internes, attributs <code>hreflang</code>, sitemap, <code>robots.txt</code> et codes HTTP.</li>
+<li>Corriger les métadonnées et données structurées pour qu’elles reflètent les coordonnées et services confirmés, sans déclarations non vérifiées.</li>
+<li>Éviter l’indexation des copies, brouillons, pages de test et versions en double.</li>
+<li>Préserver les URL déjà référencées ; toute URL supprimée doit être redirigée vers la page pertinente, ou renvoyer un statut approprié.</li>
+<li>Configurer les outils de mesure d’audience uniquement après décision du client sur l’outil, le consentement, les finalités et les données collectées.</li>
+<li>Livrer un contrôle des liens entrants/sortants et des pages les plus importantes après mise en ligne.</li>
+</ul>
+<h2>10. Données personnelles, cookies et mentions légales</h2>
+<ul>
+<li>L’agence fournit les informations juridiques exactes à publier et valide le responsable de traitement, les finalités, destinataires, durées de conservation, droits et contacts.</li>
+<li>Faire vérifier la politique de confidentialité et les mentions applicables au Sénégal et, si nécessaire, aux utilisateurs de l’Union européenne par une personne compétente.</li>
+<li>Faire l’inventaire réel des cookies, du stockage local, de Google Maps, des polices, outils statistiques, WhatsApp et autres services tiers.</li>
+<li>Si un consentement est nécessaire, le refus doit être aussi accessible que l’acceptation ; les traceurs concernés ne sont pas déposés avant le choix applicable.</li>
+<li>Ne pas affirmer qu’un formulaire est enregistré, envoyé ou supprimé si le fonctionnement technique ne le garantit pas.</li>
+<li>Les informations légales et données sensibles non destinées au public restent confidentielles.</li>
+</ul>
+<h2>11. Éléments à fournir et décisions de l’agence</h2>
+<p>La réalisation des contenus dépend de la remise et de la validation des éléments ci-dessous.</p>
+<h3>Identité et contact</h3>
+<ul>
+<li>Nom commercial et dénomination juridique à afficher.</li>
+<li>Domaine canonique, adresse e-mail principale et adresses de service à conserver.</li>
+<li>Numéros de téléphone/WhatsApp, adresse physique, horaires et personne responsable des réponses.</li>
+<li>Logo maître, variantes, couleurs, polices et droits d’utilisation.</li>
+<li>Réseaux sociaux officiels et règles de marque.</li>
+</ul>
+<h3>Contenus et offre commerciale</h3>
+<ul>
+<li>Présentation officielle de l’agence, équipe, fonctions et chiffres vérifiables.</li>
+<li>Liste définitive des services, périmètres, étapes, pièces demandées et limites.</li>
+<li>Pays effectivement desservis et procédure actuelle par pays.</li>
+<li>Liste des formations et établissements, conditions, sources et date de vérification.</li>
+<li>Tarifs d’accompagnement, modalités de devis/paiement/remboursement, et distinction des frais de tiers.</li>
+<li>Dates, quotas et critères valides pour chaque campagne.</li>
+<li>Informations validées sur l’AVI, l’assurance, les partenaires, le logement et l’accueil.</li>
+<li>Photos, témoignages et logos avec autorisations écrites et consentements requis.</li>
+<li>Brochures, vidéos et documents PDF définitifs.</li>
+</ul>
+<h3>Décisions fonctionnelles</h3>
+<ul>
+<li>Le site reste-t-il statique pour la première livraison ?</li>
+<li>Les demandes sont-elles envoyées uniquement par WhatsApp ou doivent-elles être reçues par e-mail/CRM ?</li>
+<li>Quel outil de rendez-vous utiliser, avec quelles disponibilités ?</li>
+<li>Le catalogue et les actualités doivent-ils être administrables par l’équipe ?</li>
+<li>Quelles langues sont garanties pour chaque rubrique ?</li>
+<li>Le test d’orientation doit-il rester un récapitulatif ou proposer des recommandations définies ?</li>
+<li>Quelles règles et quelles sources officielles valident le test d’éligibilité ?</li>
+<li>Le chatbot doit-il conserver des conversations ? Si oui, pendant combien de temps et qui y accède ?</li>
+<li>Quel outil d’analyse d’audience et quel niveau de mesure sont souhaités ?</li>
+</ul>
+<h2>12. Phasage recommandé</h2>
+<h3>Étapes de travail et validations obligatoires</h3>
+<table><thead><tr>
+<th>Étape</th>
+<th>Travail attendu de l’agence</th>
+<th>Livrable / validation du client</th>
+</tr></thead><tbody>
+<tr>
+<td>1. Lancement et audit</td>
+<td>Réunion de démarrage, inventaire des pages et accès nécessaires, sauvegarde de l’existant, repérage des défauts et des informations manquantes.</td>
+<td>Rapport d’audit, liste des décisions attendues et périmètre détaillé. Le client confirme les priorités avant la réalisation.</td>
+</tr>
+<tr>
+<td>2. Cadrage et préparation</td>
+<td>Confirmer l’arborescence, les contenus, les coordonnées, le comportement des formulaires, les modèles de pages et les navigateurs de référence. Remettre un devis et un calendrier par étape.</td>
+<td>Approbation écrite du périmètre, du devis et du calendrier. Les contenus commerciaux et légaux sont fournis ou validés par le client.</td>
+</tr>
+<tr>
+<td>3. Maquettes et organisation</td>
+<td>Présenter les modèles de pages et le fonctionnement commun de la navigation et du pied de page, y compris sur mobile et dans les deux langues.</td>
+<td>Le client valide les maquettes ou l’aperçu avant l’intégration générale. Les corrections demandées à cette étape sont consignées.</td>
+</tr>
+<tr>
+<td>4. Réalisation</td>
+<td>Corriger et intégrer les pages convenues sur une version de travail/test, sans modifier directement le site public. Conserver les sources et l’historique des changements.</td>
+<td>Démonstration de la version de test et liste de ce qui a été réalisé ou reste en attente.</td>
+</tr>
+<tr>
+<td>5. Recette et corrections</td>
+<td>Tester les critères de la section 16, corriger les défauts relevant du périmètre, puis fournir un rapport de recette.</td>
+<td>Le client examine la version de test, transmet ses réserves par écrit et signe l’acceptation ou le procès-verbal de réserves.</td>
+</tr>
+<tr>
+<td>6. Mise en ligne et transfert</td>
+<td>Après autorisation écrite, sauvegarder la version en ligne, publier la version acceptée et vérifier le site après publication. Transférer les sources, accès et documents.</td>
+<td>Confirmation de mise en ligne, remise des livrables et accès, puis validation finale du client.</td>
+</tr>
+</tbody></table>
+<p>L’agence indique dans son devis les dates ou durées prévues pour chaque étape, le délai de réponse attendu du client pour ses validations, les dépendances liées aux contenus et les conséquences d’un retard. Aucun délai fixe n’est présumé par le présent cahier des charges.</p>
+<h3>Estimation de facturation proposée par le prestataire</h3>
+<p><strong>Prix conseillé pour la phase 1 : 1 500 000 FCFA (XOF)</strong>, hors taxes éventuellement applicables selon le statut du prestataire. Ce montant est plus adapté à une reprise structurée d’un site HTML existant au Sénégal. Il représente environ 70 à 90 heures de travail, à confirmer après validation de l’audit, du périmètre final et des contenus.</p>
+<p>Cette estimation repose sur les hypothèses suivantes : reprise des 65 fichiers HTML existants (55 à la racine du site et 10 dans <code>docs</code>), réutilisation de la structure existante, corrections et harmonisation plutôt qu’une refonte complète, contenus et traductions fournis/validés par le client, deux cycles de retours sur les maquettes. La rédaction complète, la traduction professionnelle, le CMS, le CRM, l’espace client et toute nouvelle infrastructure sont exclus et doivent être chiffrés à part.</p>
+<table><thead><tr>
+<th>Poste facturé</th>
+<th>Montant indicatif</th>
+</tr></thead><tbody>
+<tr>
+<td>Audit, inventaire et cadrage</td>
+<td>150 000 FCFA</td>
+</tr>
+<tr>
+<td>Modèle commun de navigation, en-tête et pied de page sur le périmètre</td>
+<td>300 000 FCFA</td>
+</tr>
+<tr>
+<td>Harmonisation des pages et ajustements d’affichage mobile/ordinateur</td>
+<td>300 000 FCFA</td>
+</tr>
+<tr>
+<td>Corrections des contenus fournis, langues, liens et coordonnées</td>
+<td>250 000 FCFA</td>
+</tr>
+<tr>
+<td>Vérification des formulaires, questionnaires, chatbot et parcours de contact</td>
+<td>200 000 FCFA</td>
+</tr>
+<tr>
+<td>Référencement technique, accessibilité et performance</td>
+<td>150 000 FCFA</td>
+</tr>
+<tr>
+<td>Recette, corrections incluses, mise en ligne, documentation et transfert</td>
+<td>150 000 FCFA</td>
+</tr>
+<tr>
+<td><strong>Total forfaitaire indicatif phase 1</strong></td>
+<td><strong>1 500 000 FCFA</strong></td>
+</tr>
+</tbody></table>
+<p>Le devis final doit confirmer si le total est hors taxes ou toutes taxes comprises selon la situation fiscale du prestataire. Il doit également préciser sa durée de validité, les livrables inclus, les exclusions et le nombre de cycles de correction compris. Aucun travail supplémentaire n’est engagé sans accord écrit.</p>
+<p><strong>Échéancier de paiement proposé :</strong> 40 % au démarrage (600 000 FCFA), 40 % à la livraison de la version de test (600 000 FCFA), puis 20 % après recette et mise en ligne (300 000 FCFA). Cet échéancier est à confirmer dans le devis signé.</p>
+<p><strong>Modifications après livraison :</strong> tarif de référence proposé de <strong>15 000 FCFA par heure</strong>, avec une heure minimum pour une petite intervention. Une nouvelle page, une nouvelle fonction ou une évolution importante doit faire l’objet d’un devis forfaitaire séparé avant réalisation. Les corrections de défauts couverts par la garantie ne sont pas facturées comme des évolutions.</p>
+<p><strong>Maintenance facultative proposée :</strong> <strong>50 000 FCFA par mois</strong> pour jusqu’à deux heures de mises à jour et de support courant. Les heures supplémentaires sont facturées au tarif ci-dessus. L’hébergement, le nom de domaine, les licences, les interventions urgentes et les nouvelles fonctionnalités sont exclus de ce forfait et doivent être convenus séparément.</p>
+<p>Les dépenses récurrentes (domaine, hébergement, licences et services tiers) sont indiquées à part, avec leur périodicité, leur coût réel et le titulaire du compte qui en assure le renouvellement. Toute fonction de phase 2 doit avoir son propre prix et ne peut être ajoutée sans accord écrit du client.</p>
+<h3>Phase 0 — Cadrage et validation des contenus</h3>
+<ol>
+<li>Inventorier les pages, documents, URL, composants, scripts et services externes.</li>
+<li>Confirmer domaine, coordonnées, langues, priorités commerciales et arborescence.</li>
+<li>Remettre au client une liste des contenus manquants, contradictoires ou périmés.</li>
+<li>Obtenir l’approbation des mentions légales, tarifs, dates et critères avant de les intégrer.</li>
+</ol>
+<p><strong>Jalon de validation :</strong> arborescence, coordonnées, offre et contenus prioritaires approuvés par Einstein Services.</p>
+<h3>Phase 1 — Corrections et mise en qualité du site existant</h3>
+<ol>
+<li>Harmoniser l’en-tête, les menus, les pieds de page, les coordonnées et les appels à l’action.</li>
+<li>Corriger les contenus provisoires, doublons, erreurs, liens et écarts de traduction validés.</li>
+<li>Fiabiliser le comportement des formulaires WhatsApp et expliquer le parcours d’envoi.</li>
+<li>Revoir les pages services, tarifs, destinations, formations et contact.</li>
+<li>Clarifier la portée des tests et mettre à jour le chatbot scripté.</li>
+<li>Compléter les pages légales avec les seules données approuvées.</li>
+<li>Corriger les métadonnées et vérifier les exigences responsive, accessibilité, performance et SEO.</li>
+<li>Effectuer la recette, corriger les défauts bloquants et publier après accord écrit.</li>
+</ol>
+<h3>Phase 2 — Outils métier à chiffrer séparément</h3>
+<ul>
+<li>Administration/CMS des pages, actualités, partenaires, formations et documents.</li>
+<li>Réception centralisée, affectation, suivi et export des demandes.</li>
+<li>Agenda de rendez-vous connecté.</li>
+<li>Espace client sécurisé pour les dossiers et pièces justificatives.</li>
+<li>Historique et administration du chatbot, seulement si une conservation des échanges est justifiée et encadrée.</li>
+</ul>
+<p>Chaque fonction de phase 2 devra faire l’objet d’un périmètre, d’une maquette, d’une estimation, d’une analyse de données/sécurité et d’une recette propres.</p>
+<h4>Organisation obligatoire de la phase 2</h4>
+<table><thead><tr>
+<th>Lot</th>
+<th>Besoin de départ</th>
+<th>Livrables attendus</th>
+<th>Points à confirmer</th>
+</tr></thead><tbody>
+<tr>
+<td>CMS / administration</td>
+<td>Permettre à Einstein Services de modifier ses contenus sans intervenir sur les fichiers HTML</td>
+<td>Modèle de rôles, gestion des pages, actualités, partenaires, formations, médias, historique des modifications et restauration</td>
+<td>Nombre d’administrateurs, droits par service, langues, fréquence des sauvegardes, hébergement</td>
+</tr>
+<tr>
+<td>CRM / demandes</td>
+<td>Centraliser les demandes provenant du site et WhatsApp</td>
+<td>Création des dossiers, affectation aux conseillers, statuts, notes, filtres, export des données, historique et confirmation d’envoi</td>
+<td>Canal retenu, destinataires, SLA de suivi, durée de conservation, export RGPD/le cas applicable</td>
+</tr>
+<tr>
+<td>Agenda</td>
+<td>Permettre la prise ou la confirmation de rendez-vous</td>
+<td>Calendrier, disponibilités, créneaux, confirmations, rappels, annulations et synchronisation</td>
+<td>Fuseau horaire, personnes disponibles, durée des rendez-vous, outil tiers, traitement des absences</td>
+</tr>
+<tr>
+<td>Espace client</td>
+<td>Permettre aux étudiants de suivre leur dossier</td>
+<td>Authentification, tableau de bord, étapes, notifications, dépôt sécurisé, journal d’activité</td>
+<td>Types de pièces, taille des fichiers, autorisations, conservation, suppression, chiffrement et récupération</td>
+</tr>
+<tr>
+<td>Chatbot administrable</td>
+<td>Mettre à jour les réponses et suivre les conversations</td>
+<td>Base documentaire, historique des décisions, escalade vers WhatsApp, règles d’arrêt et tableaux de suivi</td>
+<td>Autorisation d’enregistrement, durée de conservation, accès, modèle d’intelligence retenu, coût des API</td>
+</tr>
+</tbody></table>
+<p><strong>Procédure de lancement de la phase 2 :</strong></p>
+<ol>
+<li>Élaborer les cas d’usage de chaque type d’utilisateur : étudiant, conseiller, secrétaire, administrateur, partenaire ou visiteur.</li>
+<li>Désigner les responsables métier, les droits d’accès, les données traitées et les services tiers.</li>
+<li>Valider une maquette fonctionnelle avant tout développement.</li>
+<li>Proposer une architecture, un budget d’hébergement/licences, un calendrier, un plan de sauvegarde et un plan de sécurité.</li>
+<li>Obtenir un bon pour accord signé sur le lot concerné.</li>
+<li>Développer sur un environnement séparé du site public.</li>
+<li>Tester les parcours nominaux, les droits refusés, les erreurs réseau, les tentatives d’intrusion courantes et la restauration.</li>
+<li>Former les utilisateurs autorisés, remettre les accès nominatifs, les procédures et les limitations.</li>
+<li>Publier selon un plan de bascule, puis surveiller les erreurs, la sécurité et les données.</li>
+<li>Organiser une recette approfondie et conserver les comptes rendus des incidents après mise en ligne.</li>
+</ol>
+<p><strong>Estimation indicative des lots de phase 2 :</strong></p>
+<table><thead><tr>
+<th>Lot</th>
+<th>Budget indicatif forfaitaire</th>
+<th>Hypothèse principale</th>
+</tr></thead><tbody>
+<tr>
+<td>CMS simple</td>
+<td>1 500 000 à 3 500 000 FCFA</td>
+<td>Pages, actualités, médias et rôles limités</td>
+</tr>
+<tr>
+<td>CRM / réception des demandes</td>
+<td>1 000 000 à 2 500 000 FCFA</td>
+<td>Formulaires, affectation, statuts et export</td>
+</tr>
+<tr>
+<td>Prise de rendez-vous</td>
+<td>750 000 à 1 500 000 FCFA</td>
+<td>Agenda connecté, confirmations et annulations</td>
+</tr>
+<tr>
+<td>Espace client sécurisé</td>
+<td>3 000 000 à 8 000 000 FCFA</td>
+<td>Authentification, dossiers, pièces et notifications</td>
+</tr>
+<tr>
+<td>Chatbot administrable</td>
+<td>1 500 000 à 4 000 000 FCFA</td>
+<td>Base de connaissances, administration et escalade humaine</td>
+</tr>
+</tbody></table>
+<p>Ces fourchettes sont indicatives, hors taxes, hébergement, noms de domaine, API, SMS, courriers électroniques, stockage documentaire et licences. Elles ne constituent pas un engagement commercial. Le prestataire doit remettre une estimation détaillée après la phase de cadrage.</p>
+<h2>13. Livrables exigés du prestataire</h2>
+<p>Le prix du mandat doit couvrir les livrables ci-dessous qui sont inclus dans la phase 1. Le devis précise explicitement tout élément exclu ou facturé séparément.</p>
+<ol>
+<li>Inventaire des pages et rapport d’audit de départ.</li>
+<li>Liste des défauts, risques, contenus manquants et décisions attendues du client.</li>
+<li>Maquettes ou aperçus des modèles de page concernés et preuve de leur validation avant intégration.</li>
+<li>Site corrigé et sources à jour, dans un format exploitable par le client ou un autre prestataire.</li>
+<li>Tableau des pages et correspondances français/anglais.</li>
+<li>Liste des liens, formulaires, services tiers, bibliothèques et outils d’analyse.</li>
+<li>Rapport de recette : pages, navigateurs/appareils testés, défauts détectés et corrections effectuées.</li>
+<li>Rapport succinct de performance et d’accessibilité avec limites connues.</li>
+<li>Procédures de déploiement, de sauvegarde/restauration et de mise à jour des contenus.</li>
+<li>Inventaire des comptes, DNS, hébergement et accès remis au client de manière sécurisée. Les comptes principaux doivent être au nom ou sous le contrôle du client.</li>
+<li>Formation de prise en main si des contenus éditables ou outils d’administration sont livrés.</li>
+<li>Proposition séparée et chiffrée pour toute évolution de phase 2.</li>
+<li>Confirmation écrite des éléments remis, des réserves restantes et de la date de livraison.</li>
+</ol>
+<h2>14. Modifications demandées après la mise en ligne</h2>
+<p>Après la livraison, toute demande doit suivre la procédure ci-dessous afin que le client connaisse le coût, le délai et l’impact avant d’engager une dépense.</p>
+<ul>
+<li><strong>Demande écrite du client :</strong> préciser la page ou fonction concernée, le problème ou besoin, le résultat souhaité, le texte ou les médias à intégrer et, si possible, la priorité.</li>
+<li><strong>Qualification par l’agence :</strong> indiquer si la demande correspond à un défaut par rapport au cahier des charges accepté, à une mise à jour de contenu, ou à une nouvelle évolution hors périmètre.</li>
+<li><strong>Analyse préalable :</strong> pour une évolution, l’agence décrit la solution proposée, les pages et systèmes touchés, les risques/dépendances, le délai, le coût, les frais récurrents éventuels et les critères de validation.</li>
+<li><strong>Approbation avant travaux :</strong> l’agence transmet un devis ou avenant écrit. Elle ne commence pas une évolution payante et ne dépasse pas le périmètre convenu sans acceptation écrite du client.</li>
+<li><strong>Réalisation et contrôle :</strong> l’agence sauvegarde les éléments concernés, réalise le changement sur une version de test, vérifie les pages liées et les affichages mobile/ordinateur, puis fournit un aperçu au client.</li>
+<li><strong>Validation et publication :</strong> le client approuve le résultat par écrit ou transmet ses réserves. Après approbation, l’agence publie le changement dans les conditions convenues, vérifie le site en ligne et met à jour la documentation concernée.</li>
+<li><strong>Traçabilité :</strong> conserver la demande, le devis accepté, les validations, la date de publication et la liste des fichiers/fonctions modifiés.</li>
+</ul>
+<h3>Classification des interventions</h3>
+<table><thead><tr>
+<th>Classe</th>
+<th>Exemples</th>
+<th>Délai indicatif</th>
+<th>Facturation</th>
+</tr></thead><tbody>
+<tr>
+<td>Correction mineure</td>
+<td>Correction d’une faute, mise à jour d’un numéro/titre validé, remplacement d’une image autorisée, ajout d’un lien, ajustement isolé</td>
+<td>Sous 2 jours ouvrés selon disponibilité</td>
+<td>Intervention ponctuelle ; incluse si elle relève de la garantie ou du forfait de maintenance convenu</td>
+</tr>
+<tr>
+<td>Modification mineure structurée</td>
+<td>Mise à jour de plusieurs textes ou médias sur une même page, modification de contenu récurrent, ajustement limité sur mobile</td>
+<td>2 à 5 jours ouvrés</td>
+<td>Forfait après demande simple ou heures au tarif convenu</td>
+</tr>
+<tr>
+<td>Modification majeure</td>
+<td>Nouvelle page, nouvelle rubrique, nouveau formulaire, nouveau tableau de données, refonte d’un parcours, changement de langue, nouvelle intégration ou modification du CMS</td>
+<td>1 à 8 semaines selon le périmètre</td>
+<td>Devis séparé obligatoire avec maquette, délai, étapes, coûts récurrents et recette</td>
+</tr>
+<tr>
+<td>Refactorisation technique</td>
+<td>Changement d’hébergement, migration de domaine, remplacement d’une bibliothèque critique, refonte du moteur de navigation</td>
+<td>1 à 6 semaines</td>
+<td>Devis technique séparé et plan de sauvegarde/bascule</td>
+</tr>
+<tr>
+<td>Incident critique</td>
+<td>Site inaccessible, fuite ou perte de données suspectée, vulnérabilité active, redirection frauduleuse ou corruption générale</td>
+<td>Dès constat, selon le canal d’urgence convenu</td>
+<td>Intervention d’urgence facturée selon le devis signé ; priorité sur les autres travaux</td>
+</tr>
+</tbody></table>
+<p><strong>Procédure détaillée pour une modification mineure :</strong></p>
+<ol>
+<li>Einstein Services adresse la demande par écrit avec la page concernée, le contenu exact, les médias et la date souhaitée.</li>
+<li>Le prestataire confirme si la demande est une mise à jour éditoriale, une correction de garantie ou une évolution.</li>
+<li>Le prestataire fournit une estimation simple : temps, coût, date, sauvegarde nécessaire et retours attendus.</li>
+<li>Le client approuve ou demande une correction de l’estimation.</li>
+<li>Le changement est réalisé sur une copie de travail si nécessaire.</li>
+<li>Une validation écrite est donnée avant publication.</li>
+<li>Le résultat est vérifié en ligne sur ordinateur et mobile.</li>
+<li>Le journal de maintenance indique la date, l’auteur, les fichiers concernés et la validation.</li>
+</ol>
+<p><strong>Procédure détaillée pour une modification majeure :</strong></p>
+<ol>
+<li>Rédiger une fiche de besoin décrivant le contexte, les utilisateurs, le texte, les écrans, les données et les objectifs.</li>
+<li>Identifier les impacts sur les pages, les liens, les formulaires, le référencement, la sécurité, les comptes, les sauvegardes et les données personnelles.</li>
+<li>Produire une maquette ou un parcours fonctionnel.</li>
+<li>Estimer les heures, les étapes, les coûts de développement et les dépenses récurrentes.</li>
+<li>Remettre un devis séparé ou un avenant avec périmètre inclus, exclusions, hypothèses, délais, nombre de corrections et conditions de paiement.</li>
+<li>Attendre l’acceptation écrite du devis avant tout engagement.</li>
+<li>Développer hors du site public et effectuer les tests convenus.</li>
+<li>Organiser une recette dédiée avec validation d’Einstein Services.</li>
+<li>Sauvegarder le site, publier selon une fenêtre approuvée, contrôler les liens et suivre les anomalies.</li>
+<li>Remettre les sources, accès, procédures, données de suivi et documentation de maintenance.</li>
+</ol>
+<p>Un défaut qui empêche de respecter une exigence déjà acceptée est traité selon les conditions de garantie et de recette convenues, et ne doit pas être présenté automatiquement comme une nouvelle fonctionnalité payante. Une évolution du besoin, un ajout de page ou de fonction, une refonte, une traduction nouvelle ou un changement demandé après validation est chiffré selon la procédure ci-dessus. Le devis initial doit préciser le traitement des simples corrections de contenu.</p>
+<h2>15. Garantie, support et maintenance</h2>
+<p>L’agence doit préciser dans son devis ou contrat, sans laisser ces points implicites :</p>
+<ul>
+<li>la durée de garantie après la mise en ligne et sa date de départ ;</li>
+<li>les corrections couvertes et les cas exclus de la garantie ;</li>
+<li>le canal de contact pour signaler un incident et les informations à fournir ;</li>
+<li>les délais de prise en charge annoncés, s’il y en a, selon la gravité de l’incident ;</li>
+<li>les conditions et tarifs du support après la garantie ;</li>
+<li>si une maintenance préventive ou évolutive est proposée, sa fréquence, son contenu, son prix et ses limites ;</li>
+<li>les coûts récurrents d’hébergement, de domaine, de licences et de services tiers, ainsi que la personne responsable de leur renouvellement ;</li>
+<li>les responsabilités de sauvegarde, de restauration et de traitement d’une panne ou d’un incident de sécurité.</li>
+</ul>
+<p>Aucun support permanent, délai de réponse garanti, hébergement ou entretien gratuit n’est présumé si cela n’est pas écrit dans l’offre acceptée. Le client doit pouvoir choisir une intervention ponctuelle ou un contrat de maintenance distinct.</p>
+<h3>Catalogue proposé des prestations de maintenance</h3>
+<table><thead><tr>
+<th>Prestation</th>
+<th>Contenu</th>
+<th>Fréquence</th>
+<th>Mode de facturation</th>
+</tr></thead><tbody>
+<tr>
+<td>Maintenance légère</td>
+<td>Corrections de contenus autorisés, remplacement de fichiers, vérification des liens, petits ajustements</td>
+<td>Selon demande</td>
+<td>Forfait mensuel ou heure</td>
+</tr>
+<tr>
+<td>Maintenance technique</td>
+<td>Sauvegarde, mise à jour des fichiers/serveur, contrôle des erreurs, certificat, sécurité applicable</td>
+<td>Hebdomadaire ou mensuelle</td>
+<td>Contrat séparé</td>
+</tr>
+<tr>
+<td>Surveillance</td>
+<td>Contrôle de disponibilité, erreurs techniques, formulaire, liens essentiels et certificat</td>
+<td>Quotidienne ou hebdomadaire</td>
+<td>Forfait avec seuil d’incidents</td>
+</tr>
+<tr>
+<td>Maintenance corrective</td>
+<td>Correction d’un défaut couvert ou d’une panne</td>
+<td>Après déclaration de l’incident</td>
+<td>Garantie, forfait ou urgence facturée</td>
+</tr>
+<tr>
+<td>Maintenance évolutive</td>
+<td>Nouvelle fonctionnalité, nouvelle page, campagne ou intégration</td>
+<td>Selon besoin approuvé</td>
+<td>Devis majeur séparé</td>
+</tr>
+<tr>
+<td>Interruption / incident</td>
+<td>Bascule après perte, piratage, indisponibilité ou erreur de publication</td>
+<td>Selon niveau d’urgence</td>
+<td>Intervention urgente sur devis ou accord préalable</td>
+</tr>
+</tbody></table>
+<h3>Procédure de maintenance préventive</h3>
+<ol>
+<li>Vérifier les sauvegardes disponibles et effectuer une copie avant toute intervention technique.</li>
+<li>Vérifier HTTPS, domaine, DNS, hébergement, certificat et liens principaux.</li>
+<li>Contrôler les ressources locales, les formulaires, les redirections, la navigation mobile/ordinateur et les scripts tiers.</li>
+<li>Vérifier les messages d’erreur et les ressources manquantes dans les journaux disponibles.</li>
+<li>Mettre à jour uniquement les composants approuvés par les deux parties.</li>
+<li>Tester sur une version de travail ou selon une procédure de restauration disponible.</li>
+<li>Publier pendant une fenêtre validée, puis contrôler les parcours essentiels.</li>
+<li>Archiver les opérations, sauvegardes, versions mises à jour et anomalies.</li>
+</ol>
+<h3>Procédure de maintenance corrective</h3>
+<ol>
+<li>Einstein Services décrit l’incident : heure, page, appareil, navigateur, message observé et capture utile.</li>
+<li>Le prestataire reproduit l’anomalie et qualifie sa gravité :</li>
+</ol>
+<ul>
+<li><strong>Bloquante</strong> : site indisponible, fuite ou perte de données, formulaire critique inopérant ;</li>
+<li><strong>Majeure</strong> : fonction importante ou paiement/rendez-vous/demande indisponible ;</li>
+<li><strong>Mineure</strong> : erreur limitée, affichage incorrect ou fonctionnalité secondaire.</li>
+</ul>
+<ol>
+<li>Le prestataire sauvegarde l’existant et identifie la cause probable.</li>
+<li>Une correction est réalisée sur une copie ou dans un environnement contrôlé.</li>
+<li>La correction est testée puis publiée après validation si elle change la fonctionnalité concernée.</li>
+<li>Le client reçoit une confirmation avec l’impact, les changements et les risques résiduels.</li>
+</ol>
+<h3>Modèle de calcul du devis</h3>
+<p>Tout devis ou avenant doit préciser :</p>
+<ul>
+<li>numéro, date, durée de validité, partie émettrice et coordonnées de facturation ;</li>
+<li>demande du client et objectif mesurable ;</li>
+<li>périmètre inclus, livrables, pages/fichiers concernés et exclusions ;</li>
+<li>hypothèses formulées et éléments à fournir par Einstein Services ;</li>
+<li>nombre d’écrans ou cycles de retours compris ;</li>
+<li>travail en français/anglais, traduction professionnelle incluse ou non ;</li>
+<li>volume d’heures, nombre de jours ouvrés ou forfait proposé ;</li>
+<li>taux horaire, minimum d’intervention, taxes et échéancier ;</li>
+<li>coûts récurrents d’hébergement, API, SMS, licence, stockage ou support tiers ;</li>
+<li>environnement de test, procédure de sauvegarde, de publication et de retour arrière ;</li>
+<li>critères d’acceptation et délai de validation du client ;</li>
+<li>responsabilité des délais liés à l’absence de contenu, de décision ou d’accès ;</li>
+<li>garanties, maintenance ultérieure et traitement des anomalies ;</li>
+<li>conditions d’arrêt, de livraison partielle, d’annulation et de travaux supplémentaires.</li>
+</ul>
+<h2>16. Recette et critères d’acceptation</h2>
+<p>La livraison de la phase 1 est acceptée lorsque les critères suivants sont remplis :</p>
+<ul>
+<li>Toutes les pages du périmètre sont accessibles et reliées depuis une navigation cohérente.</li>
+<li>Toutes les pages incluses disposent du même en-tête, de la même navigation et du même pied de page convenus, dans les deux langues disponibles, sans perte de contenu ni défaut d’affichage.</li>
+<li>Les URL officielles, coordonnées et liens de contact correspondent aux éléments écrits et validés par le client.</li>
+<li>Aucune page livrée ne contient de texte de démonstration, de lien cassé connu, de partenaire non autorisé ou de donnée inventée.</li>
+<li>Les versions anglaises disponibles correspondent à leur page française et les liens linguistiques ne mènent pas à une page inexistante.</li>
+<li>Les formulaires ont été testés sur téléphone et ordinateur ; leurs messages, validations et confirmations correspondent à leur fonctionnement réel.</li>
+<li>Les tests d’orientation et d’éligibilité indiquent leurs limites et ne promettent aucun résultat officiel.</li>
+<li>Le menu, les boutons, les filtres, les liens internes, les brochures, les téléchargements et le chatbot ont passé les tests de navigation convenus.</li>
+<li>Aucun défaut bloquant d’affichage ou de navigation n’est observé sur les dimensions et navigateurs de référence.</li>
+<li>Le clavier permet d’accéder aux commandes principales et les images informatives possèdent un texte alternatif approprié.</li>
+<li>Les pages importantes ne présentent pas d’erreur JavaScript bloquante ni de ressource locale manquante dans les tests de recette.</li>
+<li>Les redirections et pages canoniques correspondent au domaine final approuvé.</li>
+<li>Le client a validé par écrit les contenus commerciaux, informations juridiques et paramètres de mise en production.</li>
+<li>Les sources, accès, documentation et sauvegardes prévues au contrat ont été remis au client.</li>
+</ul>
+<p>Les parties conviennent dans le devis du délai donné au client pour la recette et du mode de validation. Toute réserve est inscrite dans un procès-verbal avec son niveau de gravité, son responsable et son échéance. Une réserve bloquante empêche l’acceptation finale jusqu’à sa correction ou jusqu’à un accord écrit entre les parties.</p>
+<h2>17. Répartition des responsabilités</h2>
+<table><thead><tr>
+<th>Einstein Services</th>
+<th>ABF Digital Services — prestataire / agence web</th>
+</tr></thead><tbody>
+<tr>
+<td>Fournir les informations officielles, valider les textes, tarifs, critères, calendriers, coordonnées et partenaires.</td>
+<td>Auditer l’existant, signaler les incohérences et ne pas compléter les informations manquantes par supposition.</td>
+</tr>
+<tr>
+<td>Obtenir les autorisations de publication des photos, témoignages, marques et logos.</td>
+<td>Intégrer les médias autorisés et optimiser leur poids et leur affichage.</td>
+</tr>
+<tr>
+<td>Valider le traitement souhaité des demandes, rendez-vous, questionnaires et conversations.</td>
+<td>Implémenter uniquement le flux convenu et en expliquer exactement le fonctionnement.</td>
+</tr>
+<tr>
+<td>Désigner un interlocuteur pour la validation des pages et tests.</td>
+<td>Réaliser les tests convenus, corriger les défauts relevant du périmètre et remettre les livrables.</td>
+</tr>
+<tr>
+<td>Faire valider les textes juridiques par un conseil compétent.</td>
+<td>Appliquer les textes et choix approuvés ; ne pas se substituer au conseil juridique.</td>
+</tr>
+<tr>
+<td>Confirmer les comptes, accès et outils qui doivent rester sous le contrôle du client.</td>
+<td>Transférer les sources, droits d’accès et documentation sans conserver de dépendance exclusive.</td>
+</tr>
+</tbody></table>
+<h2>18. Hors périmètre sans accord écrit</h2>
+<ul>
+<li>Garantie d’obtention d’un visa, d’une admission, d’une bourse ou d’un logement.</li>
+<li>Création et actualisation des critères officiels sans sources fournies et validation de l’agence.</li>
+<li>Production de contenus, traductions certifiées, photographies ou avis non fournis/validés.</li>
+<li>Outil CRM, service d’envoi d’e-mails, calendrier payant, CMS, application mobile ou espace étudiant non chiffré dans le devis.</li>
+<li>Hébergement, licences, coûts d’API, abonnement tiers ou maintenance récurrente non mentionnés au contrat.</li>
+<li>Avis juridique, audit de conformité réglementaire ou certification de sécurité.</li>
+</ul>
+<h2>19. Dénomination de la société — ABF Digital Services</h2>
+<p>Le nom retenu pour le prestataire dans le présent document est <strong>ABF Digital Services</strong>.</p>
+<p>Avant enregistrement officiel, vérification auprès des autorités compétentes ou dépôt d’une marque, la société devra confirmer que la dénomination est disponible et déjà enregistrée sous sa forme juridique.</p>
+<h3>Propositions alternatives</h3>
+<table><thead><tr>
+<th>Proposition</th>
+<th>Positionnement suggéré</th>
+</tr></thead><tbody>
+<tr>
+<td>ABF Digital</td>
+<td>Nom court, simple et adapté aux supports numériques</td>
+</tr>
+<tr>
+<td>ABF Digital Services</td>
+<td>Insiste sur les prestations et la maintenance</td>
+</tr>
+<tr>
+<td>ABF Digital Solutions</td>
+<td>Positionnement orienté solutions, applications et transformation digitale</td>
+</tr>
+<tr>
+<td>ABF Digital Consulting</td>
+<td>Convient si l’activité met l’accent sur conseil, stratégie et accompagnement</td>
+</tr>
+<tr>
+<td>ABF Digital Studio</td>
+<td>Convient si l’activité met davantage l’accent sur design, interfaces et contenus</td>
+</tr>
+<tr>
+<td>ABF Technologies</td>
+<td>Variante plus générale pour une société élargissant ses activités</td>
+</tr>
+<tr>
+<td>ABF Tech &amp; Digital</td>
+<td>Nom moderne pour services web, systèmes et conseil numérique</td>
+</tr>
+</tbody></table>
+<p><strong>Recommandation :</strong> conserver <strong>ABF Digital Services</strong> pour le cahier et les documents commerciaux, sauf dépôt officiel contraire. Ajouter une raison sociale complète au devis : dénomination, adresse, téléphone, e-mail, numéro d’identification fiscale, RCCM ou registre applicable, NINEA si nécessaire et coordonnées bancaires.</p>
+<h2>20. Approbation</h2>
+<p>Le présent cahier des charges fixe la base du mandat. Il doit être complété par le devis, le calendrier, les conditions de garantie/maintenance et les validations de contenus. Les parties indiquent ci-dessous si elles approuvent ce document comme référence du mandat. Toute modification ultérieure du périmètre doit être estimée et validée par écrit selon la section 14.</p>
+<table><thead><tr>
+<th>Pour Einstein Services</th>
+<th>Pour ABF Digital Services</th>
+</tr></thead><tbody>
+<tr>
+<td>Nom : ______________________________</td>
+<td>Nom : ______________________________</td>
+</tr>
+<tr>
+<td>Fonction : __________________________</td>
+<td>Dénomination : ABF Digital Services</td>
+</tr>
+<tr>
+<td>Date : ______________________________</td>
+<td>Date : ______________________________</td>
+</tr>
+<tr>
+<td>Signature : __________________________</td>
+<td>Signature : __________________________</td>
+</tr>
+</tbody></table></body></html>

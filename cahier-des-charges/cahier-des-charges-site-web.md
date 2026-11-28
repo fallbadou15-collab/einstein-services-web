@@ -1,13 +1,16 @@
 # Cahier des charges — mission de l’agence web
 
+**Prestataire : ABF Digital Services**
+
 ## Einstein Services — site institutionnel et d’accompagnement
 
 | Information | Détail |
 |---|---|
 | Client | Einstein Services, Yoff, Dakar, Sénégal |
+| Prestataire | ABF Digital Services |
 | Objet | Prestations attendues, étapes, livrables, validation et évolutions du site existant |
-| Version | 1.0 |
-| Date | 25 novembre 2026 |
+| Version | 2.0 |
+| Date | 28 novembre 2026 |
 | Statut | Base de travail à valider et à joindre au devis/contrat de l’agence |
 | Base de rédaction | Revue des pages, scripts et documents disponibles dans le dépôt du site |
 
@@ -272,28 +275,28 @@ L’agence indique dans son devis les dates ou durées prévues pour chaque éta
 
 ### Estimation de facturation proposée par le prestataire
 
-**Prix conseillé pour la phase 1 : 2 500 000 FCFA (XOF)**, hors taxes éventuellement applicables selon le statut du prestataire. Il s’agit d’un forfait de départ estimé pour environ 120 à 150 heures de travail, à confirmer après validation de l’audit et des contenus.
+**Prix conseillé pour la phase 1 : 1 500 000 FCFA (XOF)**, hors taxes éventuellement applicables selon le statut du prestataire. Ce montant est plus adapté à une reprise structurée d’un site HTML existant au Sénégal. Il représente environ 70 à 90 heures de travail, à confirmer après validation de l’audit, du périmètre final et des contenus.
 
 Cette estimation repose sur les hypothèses suivantes : reprise des 65 fichiers HTML existants (55 à la racine du site et 10 dans `docs`), réutilisation de la structure existante, corrections et harmonisation plutôt qu’une refonte complète, contenus et traductions fournis/validés par le client, deux cycles de retours sur les maquettes. La rédaction complète, la traduction professionnelle, le CMS, le CRM, l’espace client et toute nouvelle infrastructure sont exclus et doivent être chiffrés à part.
 
 | Poste facturé | Montant indicatif |
 |---|---:|
-| Audit, inventaire et cadrage | 250 000 FCFA |
-| Modèle commun de navigation, en-tête et pied de page sur le périmètre | 550 000 FCFA |
-| Harmonisation des pages et ajustements d’affichage mobile/ordinateur | 450 000 FCFA |
-| Corrections des contenus fournis, langues, liens et coordonnées | 350 000 FCFA |
-| Vérification des formulaires, questionnaires, chatbot et parcours de contact | 300 000 FCFA |
-| Référencement technique, accessibilité et performance | 250 000 FCFA |
-| Recette, corrections incluses, mise en ligne, documentation et transfert | 350 000 FCFA |
-| **Total forfaitaire indicatif phase 1** | **2 500 000 FCFA** |
+| Audit, inventaire et cadrage | 150 000 FCFA |
+| Modèle commun de navigation, en-tête et pied de page sur le périmètre | 300 000 FCFA |
+| Harmonisation des pages et ajustements d’affichage mobile/ordinateur | 300 000 FCFA |
+| Corrections des contenus fournis, langues, liens et coordonnées | 250 000 FCFA |
+| Vérification des formulaires, questionnaires, chatbot et parcours de contact | 200 000 FCFA |
+| Référencement technique, accessibilité et performance | 150 000 FCFA |
+| Recette, corrections incluses, mise en ligne, documentation et transfert | 150 000 FCFA |
+| **Total forfaitaire indicatif phase 1** | **1 500 000 FCFA** |
 
 Le devis final doit confirmer si le total est hors taxes ou toutes taxes comprises selon la situation fiscale du prestataire. Il doit également préciser sa durée de validité, les livrables inclus, les exclusions et le nombre de cycles de correction compris. Aucun travail supplémentaire n’est engagé sans accord écrit.
 
-**Échéancier de paiement proposé :** 40 % au démarrage (1 000 000 FCFA), 40 % à la livraison de la version de test (1 000 000 FCFA), puis 20 % après recette et mise en ligne (500 000 FCFA). Cet échéancier est à confirmer dans le devis signé.
+**Échéancier de paiement proposé :** 40 % au démarrage (600 000 FCFA), 40 % à la livraison de la version de test (600 000 FCFA), puis 20 % après recette et mise en ligne (300 000 FCFA). Cet échéancier est à confirmer dans le devis signé.
 
-**Modifications après livraison :** tarif de référence proposé de **20 000 FCFA par heure**, avec une heure minimum pour une petite intervention. Une nouvelle page, une nouvelle fonction ou une évolution importante doit faire l’objet d’un devis forfaitaire séparé avant réalisation. Les corrections de défauts couverts par la garantie ne sont pas facturées comme des évolutions.
+**Modifications après livraison :** tarif de référence proposé de **15 000 FCFA par heure**, avec une heure minimum pour une petite intervention. Une nouvelle page, une nouvelle fonction ou une évolution importante doit faire l’objet d’un devis forfaitaire séparé avant réalisation. Les corrections de défauts couverts par la garantie ne sont pas facturées comme des évolutions.
 
-**Maintenance facultative proposée :** **100 000 FCFA par mois** pour jusqu’à quatre heures de mises à jour et de support courant. Les heures supplémentaires sont facturées au tarif ci-dessus. L’hébergement, le nom de domaine, les licences, les interventions urgentes et les nouvelles fonctionnalités sont exclus de ce forfait et doivent être convenus séparément.
+**Maintenance facultative proposée :** **50 000 FCFA par mois** pour jusqu’à deux heures de mises à jour et de support courant. Les heures supplémentaires sont facturées au tarif ci-dessus. L’hébergement, le nom de domaine, les licences, les interventions urgentes et les nouvelles fonctionnalités sont exclus de ce forfait et doivent être convenus séparément.
 
 Les dépenses récurrentes (domaine, hébergement, licences et services tiers) sont indiquées à part, avec leur périodicité, leur coût réel et le titulaire du compte qui en assure le renouvellement. Toute fonction de phase 2 doit avoir son propre prix et ne peut être ajoutée sans accord écrit du client.
 
@@ -327,6 +330,41 @@ Les dépenses récurrentes (domaine, hébergement, licences et services tiers) s
 
 Chaque fonction de phase 2 devra faire l’objet d’un périmètre, d’une maquette, d’une estimation, d’une analyse de données/sécurité et d’une recette propres.
 
+#### Organisation obligatoire de la phase 2
+
+| Lot | Besoin de départ | Livrables attendus | Points à confirmer |
+|---|---|---|---|
+| CMS / administration | Permettre à Einstein Services de modifier ses contenus sans intervenir sur les fichiers HTML | Modèle de rôles, gestion des pages, actualités, partenaires, formations, médias, historique des modifications et restauration | Nombre d’administrateurs, droits par service, langues, fréquence des sauvegardes, hébergement |
+| CRM / demandes | Centraliser les demandes provenant du site et WhatsApp | Création des dossiers, affectation aux conseillers, statuts, notes, filtres, export des données, historique et confirmation d’envoi | Canal retenu, destinataires, SLA de suivi, durée de conservation, export RGPD/le cas applicable |
+| Agenda | Permettre la prise ou la confirmation de rendez-vous | Calendrier, disponibilités, créneaux, confirmations, rappels, annulations et synchronisation | Fuseau horaire, personnes disponibles, durée des rendez-vous, outil tiers, traitement des absences |
+| Espace client | Permettre aux étudiants de suivre leur dossier | Authentification, tableau de bord, étapes, notifications, dépôt sécurisé, journal d’activité | Types de pièces, taille des fichiers, autorisations, conservation, suppression, chiffrement et récupération |
+| Chatbot administrable | Mettre à jour les réponses et suivre les conversations | Base documentaire, historique des décisions, escalade vers WhatsApp, règles d’arrêt et tableaux de suivi | Autorisation d’enregistrement, durée de conservation, accès, modèle d’intelligence retenu, coût des API |
+
+**Procédure de lancement de la phase 2 :**
+
+1. Élaborer les cas d’usage de chaque type d’utilisateur : étudiant, conseiller, secrétaire, administrateur, partenaire ou visiteur.
+2. Désigner les responsables métier, les droits d’accès, les données traitées et les services tiers.
+3. Valider une maquette fonctionnelle avant tout développement.
+4. Proposer une architecture, un budget d’hébergement/licences, un calendrier, un plan de sauvegarde et un plan de sécurité.
+5. Obtenir un bon pour accord signé sur le lot concerné.
+6. Développer sur un environnement séparé du site public.
+7. Tester les parcours nominaux, les droits refusés, les erreurs réseau, les tentatives d’intrusion courantes et la restauration.
+8. Former les utilisateurs autorisés, remettre les accès nominatifs, les procédures et les limitations.
+9. Publier selon un plan de bascule, puis surveiller les erreurs, la sécurité et les données.
+10. Organiser une recette approfondie et conserver les comptes rendus des incidents après mise en ligne.
+
+**Estimation indicative des lots de phase 2 :**
+
+| Lot | Budget indicatif forfaitaire | Hypothèse principale |
+|---|---:|---|
+| CMS simple | 1 500 000 à 3 500 000 FCFA | Pages, actualités, médias et rôles limités |
+| CRM / réception des demandes | 1 000 000 à 2 500 000 FCFA | Formulaires, affectation, statuts et export |
+| Prise de rendez-vous | 750 000 à 1 500 000 FCFA | Agenda connecté, confirmations et annulations |
+| Espace client sécurisé | 3 000 000 à 8 000 000 FCFA | Authentification, dossiers, pièces et notifications |
+| Chatbot administrable | 1 500 000 à 4 000 000 FCFA | Base de connaissances, administration et escalade humaine |
+
+Ces fourchettes sont indicatives, hors taxes, hébergement, noms de domaine, API, SMS, courriers électroniques, stockage documentaire et licences. Elles ne constituent pas un engagement commercial. Le prestataire doit remettre une estimation détaillée après la phase de cadrage.
+
 ## 13. Livrables exigés du prestataire
 
 Le prix du mandat doit couvrir les livrables ci-dessous qui sont inclus dans la phase 1. Le devis précise explicitement tout élément exclu ou facturé séparément.
@@ -357,6 +395,40 @@ Après la livraison, toute demande doit suivre la procédure ci-dessous afin que
 - **Validation et publication :** le client approuve le résultat par écrit ou transmet ses réserves. Après approbation, l’agence publie le changement dans les conditions convenues, vérifie le site en ligne et met à jour la documentation concernée.
 - **Traçabilité :** conserver la demande, le devis accepté, les validations, la date de publication et la liste des fichiers/fonctions modifiés.
 
+### Classification des interventions
+
+| Classe | Exemples | Délai indicatif | Facturation |
+|---|---|---|---|
+| Correction mineure | Correction d’une faute, mise à jour d’un numéro/titre validé, remplacement d’une image autorisée, ajout d’un lien, ajustement isolé | Sous 2 jours ouvrés selon disponibilité | Intervention ponctuelle ; incluse si elle relève de la garantie ou du forfait de maintenance convenu |
+| Modification mineure structurée | Mise à jour de plusieurs textes ou médias sur une même page, modification de contenu récurrent, ajustement limité sur mobile | 2 à 5 jours ouvrés | Forfait après demande simple ou heures au tarif convenu |
+| Modification majeure | Nouvelle page, nouvelle rubrique, nouveau formulaire, nouveau tableau de données, refonte d’un parcours, changement de langue, nouvelle intégration ou modification du CMS | 1 à 8 semaines selon le périmètre | Devis séparé obligatoire avec maquette, délai, étapes, coûts récurrents et recette |
+| Refactorisation technique | Changement d’hébergement, migration de domaine, remplacement d’une bibliothèque critique, refonte du moteur de navigation | 1 à 6 semaines | Devis technique séparé et plan de sauvegarde/bascule |
+| Incident critique | Site inaccessible, fuite ou perte de données suspectée, vulnérabilité active, redirection frauduleuse ou corruption générale | Dès constat, selon le canal d’urgence convenu | Intervention d’urgence facturée selon le devis signé ; priorité sur les autres travaux |
+
+**Procédure détaillée pour une modification mineure :**
+
+1. Einstein Services adresse la demande par écrit avec la page concernée, le contenu exact, les médias et la date souhaitée.
+2. Le prestataire confirme si la demande est une mise à jour éditoriale, une correction de garantie ou une évolution.
+3. Le prestataire fournit une estimation simple : temps, coût, date, sauvegarde nécessaire et retours attendus.
+4. Le client approuve ou demande une correction de l’estimation.
+5. Le changement est réalisé sur une copie de travail si nécessaire.
+6. Une validation écrite est donnée avant publication.
+7. Le résultat est vérifié en ligne sur ordinateur et mobile.
+8. Le journal de maintenance indique la date, l’auteur, les fichiers concernés et la validation.
+
+**Procédure détaillée pour une modification majeure :**
+
+1. Rédiger une fiche de besoin décrivant le contexte, les utilisateurs, le texte, les écrans, les données et les objectifs.
+2. Identifier les impacts sur les pages, les liens, les formulaires, le référencement, la sécurité, les comptes, les sauvegardes et les données personnelles.
+3. Produire une maquette ou un parcours fonctionnel.
+4. Estimer les heures, les étapes, les coûts de développement et les dépenses récurrentes.
+5. Remettre un devis séparé ou un avenant avec périmètre inclus, exclusions, hypothèses, délais, nombre de corrections et conditions de paiement.
+6. Attendre l’acceptation écrite du devis avant tout engagement.
+7. Développer hors du site public et effectuer les tests convenus.
+8. Organiser une recette dédiée avec validation d’Einstein Services.
+9. Sauvegarder le site, publier selon une fenêtre approuvée, contrôler les liens et suivre les anomalies.
+10. Remettre les sources, accès, procédures, données de suivi et documentation de maintenance.
+
 Un défaut qui empêche de respecter une exigence déjà acceptée est traité selon les conditions de garantie et de recette convenues, et ne doit pas être présenté automatiquement comme une nouvelle fonctionnalité payante. Une évolution du besoin, un ajout de page ou de fonction, une refonte, une traduction nouvelle ou un changement demandé après validation est chiffré selon la procédure ci-dessus. Le devis initial doit préciser le traitement des simples corrections de contenu.
 
 ## 15. Garantie, support et maintenance
@@ -373,6 +445,59 @@ L’agence doit préciser dans son devis ou contrat, sans laisser ces points imp
 - les responsabilités de sauvegarde, de restauration et de traitement d’une panne ou d’un incident de sécurité.
 
 Aucun support permanent, délai de réponse garanti, hébergement ou entretien gratuit n’est présumé si cela n’est pas écrit dans l’offre acceptée. Le client doit pouvoir choisir une intervention ponctuelle ou un contrat de maintenance distinct.
+
+### Catalogue proposé des prestations de maintenance
+
+| Prestation | Contenu | Fréquence | Mode de facturation |
+|---|---|---|---|
+| Maintenance légère | Corrections de contenus autorisés, remplacement de fichiers, vérification des liens, petits ajustements | Selon demande | Forfait mensuel ou heure | 
+| Maintenance technique | Sauvegarde, mise à jour des fichiers/serveur, contrôle des erreurs, certificat, sécurité applicable | Hebdomadaire ou mensuelle | Contrat séparé |
+| Surveillance | Contrôle de disponibilité, erreurs techniques, formulaire, liens essentiels et certificat | Quotidienne ou hebdomadaire | Forfait avec seuil d’incidents |
+| Maintenance corrective | Correction d’un défaut couvert ou d’une panne | Après déclaration de l’incident | Garantie, forfait ou urgence facturée |
+| Maintenance évolutive | Nouvelle fonctionnalité, nouvelle page, campagne ou intégration | Selon besoin approuvé | Devis majeur séparé |
+| Interruption / incident | Bascule après perte, piratage, indisponibilité ou erreur de publication | Selon niveau d’urgence | Intervention urgente sur devis ou accord préalable |
+
+### Procédure de maintenance préventive
+
+1. Vérifier les sauvegardes disponibles et effectuer une copie avant toute intervention technique.
+2. Vérifier HTTPS, domaine, DNS, hébergement, certificat et liens principaux.
+3. Contrôler les ressources locales, les formulaires, les redirections, la navigation mobile/ordinateur et les scripts tiers.
+4. Vérifier les messages d’erreur et les ressources manquantes dans les journaux disponibles.
+5. Mettre à jour uniquement les composants approuvés par les deux parties.
+6. Tester sur une version de travail ou selon une procédure de restauration disponible.
+7. Publier pendant une fenêtre validée, puis contrôler les parcours essentiels.
+8. Archiver les opérations, sauvegardes, versions mises à jour et anomalies.
+
+### Procédure de maintenance corrective
+
+1. Einstein Services décrit l’incident : heure, page, appareil, navigateur, message observé et capture utile.
+2. Le prestataire reproduit l’anomalie et qualifie sa gravité :
+   - **Bloquante** : site indisponible, fuite ou perte de données, formulaire critique inopérant ;
+   - **Majeure** : fonction importante ou paiement/rendez-vous/demande indisponible ;
+   - **Mineure** : erreur limitée, affichage incorrect ou fonctionnalité secondaire.
+3. Le prestataire sauvegarde l’existant et identifie la cause probable.
+4. Une correction est réalisée sur une copie ou dans un environnement contrôlé.
+5. La correction est testée puis publiée après validation si elle change la fonctionnalité concernée.
+6. Le client reçoit une confirmation avec l’impact, les changements et les risques résiduels.
+
+### Modèle de calcul du devis
+
+Tout devis ou avenant doit préciser :
+
+- numéro, date, durée de validité, partie émettrice et coordonnées de facturation ;
+- demande du client et objectif mesurable ;
+- périmètre inclus, livrables, pages/fichiers concernés et exclusions ;
+- hypothèses formulées et éléments à fournir par Einstein Services ;
+- nombre d’écrans ou cycles de retours compris ;
+- travail en français/anglais, traduction professionnelle incluse ou non ;
+- volume d’heures, nombre de jours ouvrés ou forfait proposé ;
+- taux horaire, minimum d’intervention, taxes et échéancier ;
+- coûts récurrents d’hébergement, API, SMS, licence, stockage ou support tiers ;
+- environnement de test, procédure de sauvegarde, de publication et de retour arrière ;
+- critères d’acceptation et délai de validation du client ;
+- responsabilité des délais liés à l’absence de contenu, de décision ou d’accès ;
+- garanties, maintenance ultérieure et traitement des anomalies ;
+- conditions d’arrêt, de livraison partielle, d’annulation et de travaux supplémentaires.
 
 ## 16. Recette et critères d’acceptation
 
@@ -397,7 +522,7 @@ Les parties conviennent dans le devis du délai donné au client pour la recette
 
 ## 17. Répartition des responsabilités
 
-| Einstein Services | Prestataire / agence web |
+| Einstein Services | ABF Digital Services — prestataire / agence web |
 |---|---|
 | Fournir les informations officielles, valider les textes, tarifs, critères, calendriers, coordonnées et partenaires. | Auditer l’existant, signaler les incohérences et ne pas compléter les informations manquantes par supposition. |
 | Obtenir les autorisations de publication des photos, témoignages, marques et logos. | Intégrer les médias autorisés et optimiser leur poids et leur affichage. |
@@ -415,13 +540,33 @@ Les parties conviennent dans le devis du délai donné au client pour la recette
 - Hébergement, licences, coûts d’API, abonnement tiers ou maintenance récurrente non mentionnés au contrat.
 - Avis juridique, audit de conformité réglementaire ou certification de sécurité.
 
-## 19. Approbation
+## 19. Dénomination de la société — ABF Digital Services
+
+Le nom retenu pour le prestataire dans le présent document est **ABF Digital Services**.
+
+Avant enregistrement officiel, vérification auprès des autorités compétentes ou dépôt d’une marque, la société devra confirmer que la dénomination est disponible et déjà enregistrée sous sa forme juridique.
+
+### Propositions alternatives
+
+| Proposition | Positionnement suggéré |
+|---|---|
+| ABF Digital | Nom court, simple et adapté aux supports numériques |
+| ABF Digital Services | Insiste sur les prestations et la maintenance |
+| ABF Digital Solutions | Positionnement orienté solutions, applications et transformation digitale |
+| ABF Digital Consulting | Convient si l’activité met l’accent sur conseil, stratégie et accompagnement |
+| ABF Digital Studio | Convient si l’activité met davantage l’accent sur design, interfaces et contenus |
+| ABF Technologies | Variante plus générale pour une société élargissant ses activités |
+| ABF Tech & Digital | Nom moderne pour services web, systèmes et conseil numérique |
+
+**Recommandation :** conserver **ABF Digital Services** pour le cahier et les documents commerciaux, sauf dépôt officiel contraire. Ajouter une raison sociale complète au devis : dénomination, adresse, téléphone, e-mail, numéro d’identification fiscale, RCCM ou registre applicable, NINEA si nécessaire et coordonnées bancaires.
+
+## 20. Approbation
 
 Le présent cahier des charges fixe la base du mandat. Il doit être complété par le devis, le calendrier, les conditions de garantie/maintenance et les validations de contenus. Les parties indiquent ci-dessous si elles approuvent ce document comme référence du mandat. Toute modification ultérieure du périmètre doit être estimée et validée par écrit selon la section 14.
 
-| Pour Einstein Services | Pour le prestataire |
+| Pour Einstein Services | Pour ABF Digital Services |
 |---|---|
 | Nom : ______________________________ | Nom : ______________________________ |
-| Fonction : __________________________ | Société : ___________________________ |
+| Fonction : __________________________ | Dénomination : ABF Digital Services |
 | Date : ______________________________ | Date : ______________________________ |
 | Signature : __________________________ | Signature : __________________________ |

@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=20261128-0009" />
     <link
       rel="canonical"
       href="https://einstein-services.com/contact-en.html"
@@ -62,6 +62,7 @@
         "name": "Einstein Services",
         "alternateName": "Einstein Services Voyages",
         "url": "https://einstein-services.com/index-en.html",
+        "hasMap": "https://www.google.com/maps/place/Einstein+Services/@14.7581726,-17.4781207,16z/data=!4m6!3m5!1s0xec10d7f95461d51:0x597dacc88da1e214!8m2!3d14.7581726!4d-17.4781207!16s%2Fg%2F11z_r7_ypc",
         "logo": "https://einstein-services.com/img/logo.svg",
         "description": "Guidance and international mobility agency in Yoff, Dakar.",
         "foundingDate": "2024",
@@ -86,10 +87,43 @@
   <link rel="alternate" hreflang="fr" href="https://einstein-services.com/contact.html" />
   <link rel="alternate" hreflang="en" href="https://einstein-services.com/contact-en.html" />
   <link rel="alternate" hreflang="x-default" href="https://einstein-services.com/" />
-  <link rel="stylesheet" href="css/site-header.css?v=20261119-0009" />
-</head>
+  <link rel="stylesheet" href="css/site-header.css?v=20261128-0014" />
+      <!-- site-intro-head:start -->
+    <script>
+      try {
+        if (!sessionStorage.getItem("einstein-intro-seen")) {
+          sessionStorage.setItem("einstein-intro-seen", "1");
+          document.documentElement.classList.add("site-intro-pending");
+        }
+      } catch {
+        document.documentElement.classList.add("site-intro-pending");
+      }
+    </script>
+    <!-- site-intro-head:end -->
+  </head>
   <body>
-    <!-- ===== NAVBAR ===== -->
+<!-- site-intro:start -->
+    <div class="site-intro" id="siteIntro" role="status" aria-label="Loading Einstein Services">
+      <img class="site-intro-logo" src="img/logo-light.svg" alt="Einstein Services" />
+      <div class="site-intro-scene" aria-hidden="true">
+        <div class="site-intro-globe">
+          <img src="img/real-world-globe.svg" alt="" />
+        </div>
+        <div class="site-intro-orbit">
+          <span class="site-intro-plane">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M5 34.5 58 8 39 57l-8-17-13 9 2-16z" />
+              <path class="site-intro-plane-window" d="m20 33 25-15-17 22z" />
+            </svg>
+            <img src="img/flags/sn.svg" alt="" />
+          </span>
+        </div>
+      </div>
+      <p class="site-intro-message">Your journey starts here</p>
+      <div class="site-intro-progress" aria-hidden="true"><span></span></div>
+    </div>
+    <!-- site-intro:end -->
+<!-- ===== NAVBAR ===== -->
     <header class="navbar">
       <div class="container nav-inner">
         <a href="index-en.html" class="logo" aria-label="Einstein Services home">
@@ -166,7 +200,7 @@
               <p>
                 🗺️ Airport Road, Dakar 12000, Senegal —
                 <a
-                  href="https://maps.app.goo.gl/gK5sjCCxLmxj2kCU7"
+                  href="https://www.google.com/maps/place/Einstein+Services/@14.7581726,-17.4781207,16z/data=!4m6!3m5!1s0xec10d7f95461d51:0x597dacc88da1e214!8m2!3d14.7581726!4d-17.4781207!16s%2Fg%2F11z_r7_ypc"
                   target="_blank"
                   rel="noopener"
                   >Open in Google Maps</a
@@ -176,7 +210,7 @@
             <div class="map-wrap">
               <iframe
                 title="Map — Einstein Services, Airport Road, Dakar 12000, Senegal"
-                src="https://www.google.com/maps?q=14.7581726,-17.4781207&z=16&hl=en&output=embed"
+                src="https://www.google.com/maps?q=Einstein+Services%2C+Dakar%2C+Senegal&ll=14.7581726%2C-17.4781207&z=16&hl=en&output=embed"
                 width="100%"
                 height="280"
                 style="border: 0; border-radius: 18px"
@@ -212,6 +246,21 @@
               name="tel"
               placeholder="Your phone / WhatsApp"
             />
+            <label class="sr-only" for="contact-country">Country of residence</label>
+            <select id="contact-country" name="country" required>
+              <option value="" disabled selected>Country of residence</option>
+              <option value="Senegal">Senegal</option>
+              <option value="France">France</option>
+              <option value="Canada">Canada</option>
+              <option value="Belgium">Belgium</option>
+              <option value="Switzerland">Switzerland</option>
+              <option value="Italy">Italy</option>
+              <option value="Morocco">Morocco</option>
+              <option value="Ivory Coast">Ivory Coast</option>
+              <option value="Mali">Mali</option>
+              <option value="Guinea">Guinea</option>
+              <option value="Other">Other country</option>
+            </select>
             <label class="sr-only" for="contact-destination"
               >Preferred destination</label
             >
@@ -224,6 +273,35 @@
               <option>Italy</option>
               <option>Other</option>
             </select>
+            <fieldset class="form-services" aria-describedby="contact-services-help">
+              <legend class="form-services-legend">Select the services</legend>
+              <p class="form-services-help" id="contact-services-help">Choose one or more services. This selection is optional.</p>
+              <details class="form-services-dropdown" data-empty-label="No services selected" data-one-label="service selected" data-many-label="services selected">
+                <summary class="form-services-summary">
+                  <span>Choose your services</span>
+                  <span class="form-services-count" aria-live="polite">No services selected</span>
+                </summary>
+              <div class="form-service-grid">
+                <label class="form-service-option"><input type="checkbox" name="service" value="Guidance and advice" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🎓</span><span class="form-service-copy"><strong>Guidance and advice</strong><small>Choose your course, institution and destination.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Pre-enrolment and admissions" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">📝</span><span class="form-service-copy"><strong>Pre-enrolment and admissions</strong><small>Parcoursup, Campus France and applications.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Visa assistance" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🛂</span><span class="form-service-copy"><strong>Visa assistance</strong><small>Document preparation and consular steps.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Funding, AVI and scholarships" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">💳</span><span class="form-service-copy"><strong>Funding, AVI and scholarships</strong><small>Guarantees and proof of financial resources.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Student housing" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🏠</span><span class="form-service-copy"><strong>Student housing</strong><small>Housing search and accommodation solutions.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Ticketing and flights" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">✈️</span><span class="form-service-copy"><strong>Ticketing and flights</strong><small>Air tickets and departure planning.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Hotels and stays" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🏨</span><span class="form-service-copy"><strong>Hotels and stays</strong><small>Reservations and business travel.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Travel and health insurance" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🛡️</span><span class="form-service-copy"><strong>Travel and health insurance</strong><small>Options for studying abroad.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Project incubation" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🚀</span><span class="form-service-copy"><strong>Project incubation</strong><small>Project development and support.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Arrival and settlement support" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🧳</span><span class="form-service-copy"><strong>Arrival and settlement support</strong><small>Welcome, transfer and settling in.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Long-term study support" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">📚</span><span class="form-service-copy"><strong>Long-term study support</strong><small>Support throughout your study journey.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Professional partnership" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">🤝</span><span class="form-service-copy"><strong>Professional partnership</strong><small>Connect with our partnerships team.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+                <label class="form-service-option"><input type="checkbox" name="service" value="Other request" /><span class="form-service-card"><span class="form-service-icon" aria-hidden="true">✨</span><span class="form-service-copy"><strong>Other request</strong><small>A different or additional need.</small></span><span class="form-service-check" aria-hidden="true"></span></span></label>
+              </div>
+              </details>
+              <div class="form-service-other">
+                <label for="contact-service-other">Tell us about another need (optional)</label>
+                <input id="contact-service-other" type="text" name="service_other" placeholder="e.g. personalized support" />
+              </div>
+            </fieldset>
             <label class="sr-only" for="contact-message"
               >Tell us about your project</label
             >
@@ -234,12 +312,25 @@
               placeholder="Tell us about your project…"
               required
             ></textarea>
+            <div class="form-consents">
+              <label class="form-consent">
+                <input type="checkbox" name="terms" value="accepted" required />
+                <span>I have read and accept the <a href="conditions-generales-en.html">Terms and Conditions</a> (draft pending review).</span>
+              </label>
+              <label class="form-consent">
+                <input type="checkbox" name="privacy_consent" value="accepted" required />
+                <span>I agree to the use of my data to process this request, in accordance with the <a href="politique-confidentialite-en.html">privacy policy</a>.</span>
+              </label>
+              <label class="form-consent form-consent-optional">
+                <input type="checkbox" name="newsletter" value="yes" />
+                <span>I would like to receive Einstein Services news and newsletter by email <small>(optional, not pre-selected)</small></span>
+              </label>
+            </div>
             <button type="submit" class="btn btn-orange btn-lg">
-              Continue on WhatsApp
+              Send my request
             </button>
             <p class="form-ok" id="formOk" hidden>
-              WhatsApp will open with your pre-filled message. Send it in
-              WhatsApp to transmit your request.
+              Your request has been received. Our team will contact you shortly.
             </p>
           </form>
         </div>
@@ -250,10 +341,7 @@
         <div class="container">
           <div class="section-head">
             <h2>Book an <span class="grad-orange">appointment</span></h2>
-            <p>
-              The terms and the online appointment booking link are to be
-              confirmed by the agency.
-            </p>
+            <p>Choose an appointment that suits you with our team.</p>
           </div>
           <div class="card rdv-card">
             <div class="card-icon pill-blue">🗓️</div>
@@ -303,14 +391,14 @@
       <div class="site-footer-inner">
         <section class="site-footer-brand" aria-label="About Einstein Services">
           <a class="site-footer-logo" href="index-en.html">
-            <img src="img/logo-light.svg" alt="Einstein Services" />
+            <img src="img/logo.svg" alt="Einstein Services" />
           </a>
           <p>Einstein Services supports students with international study plans, from choosing a course to preparing for departure.</p>
           <div class="site-footer-socials" aria-label="Follow us">
-            <a href="https://www.facebook.com/einsteinservicesvoyages1" target="_blank" rel="noopener noreferrer">Facebook</a>
-            <a href="https://www.instagram.com/einsteinservices360/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.linkedin.com/company/einsteinservices" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.tiktok.com/@einsteinservices1" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.facebook.com/einsteinservicesvoyages1" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img src="img/facebook.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.instagram.com/einsteinservices360/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="img/instagram.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.linkedin.com/company/einsteinservices" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="img/linkedin.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.tiktok.com/@einsteinservices1" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="img/tiktok.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
           </div>
         </section>
         <section class="site-footer-column">
@@ -341,16 +429,21 @@
           <h2>Legal</h2>
           <ul>
             <li><a href="mentions-legales-en.html">Legal notice</a></li>
+            <li><a href="conditions-generales-en.html">Terms and Conditions</a></li>
             <li><a href="politique-confidentialite-en.html">Privacy policy</a></li>
           </ul>
         </section>
       </div>
       <div class="site-footer-bottom">
         <p>© 2026 Einstein Services. All rights reserved.</p>
+        <p>Conception and maintenance: ABF Digital Services</p>
       </div>
     </footer>
-    <script src="js/code.js"></script>
-    <script src="js/chatbot.js"></script>
-<script src="js/site-header.js?v=20261121-0001"></script>
-</body>
+    <script src="js/code.js?v=20261128-0004"></script>
+    <script src="js/chatbot.js?v=20261128-0002"></script>
+<script src="js/site-header.js?v=20261128-0003"></script>
+      <!-- site-intro-script:start -->
+    <script src="js/site-intro.js" defer></script>
+    <!-- site-intro-script:end -->
+  </body>
 </html>

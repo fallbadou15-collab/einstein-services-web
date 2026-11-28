@@ -7,14 +7,47 @@
     <meta name="description" content="Accompagnement à la constitution du dossier de visa et à la préparation du rendez-vous consulaire." />
     <link rel="canonical" href="https://einstein-services.com/service-visa.html" />
     <link rel="icon" href="img/einstein-services-logo.png" type="image/png" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=20261128-0009" />
     <link rel="alternate" hreflang="fr" href="https://einstein-services.com/service-visa.html" />
   <link rel="alternate" hreflang="en" href="https://einstein-services.com/service-visa-en.html" />
   <link rel="alternate" hreflang="x-default" href="https://einstein-services.com/" />
-  <link rel="stylesheet" href="css/site-header.css?v=20261119-0009" />
-</head>
+  <link rel="stylesheet" href="css/site-header.css?v=20261128-0014" />
+      <!-- site-intro-head:start -->
+    <script>
+      try {
+        if (!sessionStorage.getItem("einstein-intro-seen")) {
+          sessionStorage.setItem("einstein-intro-seen", "1");
+          document.documentElement.classList.add("site-intro-pending");
+        }
+      } catch {
+        document.documentElement.classList.add("site-intro-pending");
+      }
+    </script>
+    <!-- site-intro-head:end -->
+  </head>
   <body>
-    <header class="navbar">
+<!-- site-intro:start -->
+    <div class="site-intro" id="siteIntro" role="status" aria-label="Chargement d'Einstein Services">
+      <img class="site-intro-logo" src="img/logo-light.svg" alt="Einstein Services" />
+      <div class="site-intro-scene" aria-hidden="true">
+        <div class="site-intro-globe">
+          <img src="img/real-world-globe.svg" alt="" />
+        </div>
+        <div class="site-intro-orbit">
+          <span class="site-intro-plane">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M5 34.5 58 8 39 57l-8-17-13 9 2-16z" />
+              <path class="site-intro-plane-window" d="m20 33 25-15-17 22z" />
+            </svg>
+            <img src="img/flags/sn.svg" alt="" />
+          </span>
+        </div>
+      </div>
+      <p class="site-intro-message">Votre voyage commence ici</p>
+      <div class="site-intro-progress" aria-hidden="true"><span></span></div>
+    </div>
+    <!-- site-intro:end -->
+<header class="navbar">
       <div class="container nav-inner">
         <a href="index.html" class="logo" aria-label="Accueil Einstein Services">
           <img src="img/logo.svg" alt="Einstein Services" class="logo-img" />
@@ -52,14 +85,14 @@
       <div class="site-footer-inner">
         <section class="site-footer-brand" aria-label="À propos d'Einstein Services">
           <a class="site-footer-logo" href="index.html">
-            <img src="img/logo-light.svg" alt="Einstein Services" />
+            <img src="img/logo.svg" alt="Einstein Services" />
           </a>
           <p>Einstein Services accompagne les étudiants dans leurs projets d'études à l'étranger, de l'orientation aux démarches avant le départ.</p>
           <div class="site-footer-socials" aria-label="Suivez-nous">
-            <a href="https://www.facebook.com/einsteinservicesvoyages1" target="_blank" rel="noopener noreferrer">Facebook</a>
-            <a href="https://www.instagram.com/einsteinservices360/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.linkedin.com/company/einsteinservices" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.tiktok.com/@einsteinservices1" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.facebook.com/einsteinservicesvoyages1" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img src="img/facebook.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.instagram.com/einsteinservices360/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="img/instagram.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.linkedin.com/company/einsteinservices" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="img/linkedin.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+            <a href="https://www.tiktok.com/@einsteinservices1" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="img/tiktok.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
           </div>
         </section>
         <section class="site-footer-column">
@@ -83,22 +116,27 @@
             <li><a href="tel:+221338305460">+221 33 830 54 60</a></li>
             <li><a href="tel:+221787927373">+221 78 792 73 73</a></li>
             <li><a href="tel:+221787338181">+221 78 733 81 81</a></li>
-            <li>Route de l'Aéroport, près de la Senelec, Yoff, Dakar, Sénégal</li>
+            <li>Route de l'Aéroport, Dakar 12000, Sénégal</li>
           </ul>
         </section>
         <section class="site-footer-column">
           <h2>Informations légales</h2>
           <ul>
             <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="conditions-generales.html">Conditions générales</a></li>
             <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
           </ul>
         </section>
       </div>
       <div class="site-footer-bottom">
         <p>© 2026 Einstein Services. Tous droits réservés.</p>
+        <p>Conception et maintenance : ABF Digital Services</p>
       </div>
     </footer>
-    <script src="js/code.js"></script><script src="js/chatbot.js"></script><script src="js/service-detail-page.js"></script>
-<script src="js/site-header.js?v=20261121-0001"></script>
-</body>
+    <script src="js/code.js"></script><script src="js/chatbot.js?v=20261128-0002"></script><script src="js/service-detail-page.js"></script>
+<script src="js/site-header.js?v=20261128-0003"></script>
+      <!-- site-intro-script:start -->
+    <script src="js/site-intro.js" defer></script>
+    <!-- site-intro-script:end -->
+  </body>
 </html>

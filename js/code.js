@@ -17,39 +17,151 @@ document.querySelectorAll(".faq-q").forEach((q) => {
   });
 });
 
-// Formulaire de contact — prépare un message WhatsApp à envoyer par l'utilisateur
-// ⚠️ Remplacez le numéro ci-dessous par le vrai numéro WhatsApp de l'agence
-// au format international sans + ni espaces (ex. : 33612345678)
+document.querySelectorAll(".form-services-dropdown").forEach((dropdown) => {
+  const count = dropdown.querySelector(".form-services-count");
+  if (!count) return;
+
+  const updateCount = () => {
+    const selectedCount = dropdown.querySelectorAll(
+      'input[name="service"]:checked',
+    ).length;
+    count.textContent =
+      selectedCount === 0
+        ? dropdown.dataset.emptyLabel
+        : `${selectedCount} ${
+            selectedCount === 1
+              ? dropdown.dataset.oneLabel
+              : dropdown.dataset.manyLabel
+          }`;
+  };
+
+  dropdown
+    .querySelectorAll('input[name="service"]')
+    .forEach((input) => input.addEventListener("change", updateCount));
+
+  const form = dropdown.closest("form");
+  if (form) {
+    form.addEventListener("reset", () => window.setTimeout(updateCount, 0));
+  }
+
+  updateCount();
+});
+
 const WHATSAPP_NUMBER = "221787927373";
+
+window.EINSTEIN_EMAIL_CONFIG = {
+  recipient: "contact@einstein-services.com",
+  serviceId: "",
+  templateId: "",
+  publicKey: "",
+};
+
+function openWhatsAppFallback(message) {
+  window.open(
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+    "_blank",
+  );
+}
+
+async function sendContactRequest(form) {
+  const data = new FormData(form);
+  const isEnglish = document.documentElement.lang === "en";
+  const name = data.get("nom") || data.get("name") || "";
+  const email = data.get("email") || "";
+  const phone = data.get("tel") || data.get("phone") || "";
+  const country = data.get("country") || "";
+  const destination = data.get("destination") || "";
+  const services = data
+    .getAll("service")
+    .filter((value) => typeof value === "string" && value.trim());
+  const otherService = String(data.get("service_other") || "").trim();
+  if (otherService) {
+    services.push(isEnglish ? `Other: ${otherService}` : `Autre : ${otherService}`);
+  }
+  const service = services.join(", ");
+  const termsAccepted = data.get("terms") === "accepted";
+  const privacyConsent = data.get("privacy_consent") === "accepted";
+  const newsletterOptIn = data.get("newsletter") === "yes";
+  const message = data.get("message") || "";
+
+  const content = isEnglish
+    ? `Hello Einstein Services,\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nCountry: ${country}\nDestination: ${destination || "not specified"}\nServices: ${service || "not specified"}\nTerms accepted: ${termsAccepted ? "Yes" : "No"}\nData processing consent: ${privacyConsent ? "Yes" : "No"}\nNewsletter opt-in: ${newsletterOptIn ? "Yes" : "No"}\n\nMessage:\n${message}`
+    : `Bonjour Einstein Services,\n\nNom : ${name}\nEmail : ${email}\nTéléphone : ${phone || "non renseigné"}\nPays : ${country}\nDestination : ${destination || "non précisée"}\nServices : ${service || "non précisé"}\nConditions générales acceptées : ${termsAccepted ? "Oui" : "Non"}\nConsentement au traitement des données : ${privacyConsent ? "Oui" : "Non"}\nInscription à la newsletter : ${newsletterOptIn ? "Oui" : "Non"}\n\nMessage :\n${message}`;
+
+  const config = window.EINSTEIN_EMAIL_CONFIG;
+  if (config.serviceId && config.templateId && config.publicKey) {
+    if (!window.emailjs) {
+      await new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js";
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.appendChild(script);
+      });
+    }
+    window.emailjs.init({ publicKey: config.publicKey });
+    await window.emailjs.send(config.serviceId, config.templateId, {
+      from_name: name,
+      from_email: email,
+      phone,
+      country,
+      destination,
+      service,
+      terms_accepted: termsAccepted ? "yes" : "no",
+      privacy_consent: privacyConsent ? "yes" : "no",
+      newsletter_optin: newsletterOptIn ? "yes" : "no",
+      message,
+      to_email: config.recipient,
+    });
+    return "email";
+  }
+
+  openWhatsAppFallback(content);
+  return "whatsapp";
+}
 
 const form = document.getElementById("contactForm");
 if (form) {
-  form.addEventListener("submit", (e) => {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const formOk = document.getElementById("formOk");
     if (!form.reportValidity()) return;
 
-    const data = new FormData(form);
-    const message =
-      `utilise du boostrp Einstein Services ! 👋\n\n` +
-      `👤 Nom : ${data.get("nom")}\n` +
-      `📧 Email : ${data.get("email")}\n` +
-      `📱 Téléphone : ${data.get("tel") || "non renseigné"}\n` +
-      `🌍 Destination : ${data.get("destination")}\n\n` +
-      `🎓 Formation : ${new URLSearchParams(window.location.search).get("formation") || "non précisée"}\n\n` +
-      `💬 Message :\n${data.get("message")}`;
+    const submitButton = form.querySelector('[type="submit"]');
+    if (submitButton) {
+      submitButton.disabled = true;
+    }
 
-    // Ouvre WhatsApp avec le message pré-rempli
-    window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
-      "_blank",
-    );
+    const isEnglish = document.documentElement.lang === "en";
+    const status =
+      document.getElementById("formOk") ||
+      document.getElementById("formMsg");
 
-    if (formOk) {
-      formOk.textContent =
-        "WhatsApp s'ouvre avec votre message prérempli. Vérifiez-le puis appuyez sur Envoyer pour transmettre votre demande.";
-      formOk.hidden = false;
-      formOk.setAttribute("role", "status");
+    try {
+      const sentBy = await sendContactRequest(form);
+      if (status) {
+        status.hidden = false;
+        status.className = status.className.replace(/\bko\b/g, "").trim() + " ok";
+        status.textContent =
+          sentBy === "email"
+            ? (isEnglish
+                ? "Your request has been sent. A member of Einstein Services will contact you."
+                : "Votre demande a été envoyée. Un conseiller Einstein Services vous contactera.")
+            : (isEnglish
+                ? "WhatsApp is open with your request. Send the message to complete it."
+                : "WhatsApp est ouvert avec votre demande. Envoyez le message pour la transmettre.");
+      }
+      if (sentBy === "email") form.reset();
+    } catch (_error) {
+      if (status) {
+        status.hidden = false;
+        status.className = status.className.replace(/\bok\b/g, "").trim() + " ko";
+        status.textContent =
+          isEnglish
+            ? "The request could not be sent. Please use WhatsApp or call our team."
+            : "Votre demande n’a pas pu être envoyée. Utilisez WhatsApp ou appelez notre équipe.";
+      }
+    } finally {
+      if (submitButton) submitButton.disabled = false;
     }
   });
 }
