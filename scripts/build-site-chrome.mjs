@@ -359,7 +359,7 @@ function addSiteIntro(html, isEnglish) {
     )
     .replace(
       /(src="js\/chatbot\.js)(?:\?v=[^"]*)?"/g,
-      '$1?v=20261128-0002"',
+      '$1?v=20261128-0007"',
     );
 }
 

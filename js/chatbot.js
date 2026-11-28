@@ -183,7 +183,7 @@ const NAFI_HTML = `
 <div id="nafiWidget" aria-live="polite">
   <div class="nafi-panel" id="nafiPanel" role="dialog" aria-label="${NAFI_IS_ENGLISH ? "Chat with Nafi" : "Discussion avec Nafi"}" hidden>
     <div class="nafi-head">
-      <div class="nafi-avatar">🤖</div>
+      <div class="nafi-avatar" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" /></div>
       <div>
         <strong>Nafi</strong>
         <small>${NAFI_IS_ENGLISH ? "Einstein Services assistant — online" : "Assistante Einstein Services — en ligne"}</small>
@@ -205,7 +205,7 @@ const NAFI_HTML = `
     </form>
   </div>
   <button class="nafi-toggle" id="nafiToggle" aria-label="${NAFI_IS_ENGLISH ? "Open chat with Nafi" : "Ouvrir le chat avec Nafi"}" aria-expanded="false" aria-controls="nafiPanel">
-    <span>💬</span>
+    <span class="nafi-toggle-portrait" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" /></span>
   </button>
 </div>`;
 
@@ -216,15 +216,150 @@ document.body.appendChild(nafiWidgetWrap);
 const nafiPanel = document.getElementById("nafiPanel");
 const nafiToggle = document.getElementById("nafiToggle");
 const nafiClose = document.getElementById("nafiClose");
+const nafiHead = nafiPanel.querySelector(".nafi-head");
 const nafiBody = document.getElementById("nafiBody");
 const nafiForm = document.getElementById("nafiForm");
 const nafiText = document.getElementById("nafiText");
+const nafiWidget = document.getElementById("nafiWidget");
+let nafiDragState = null;
+let nafiSuppressClick = false;
+
+function updateNafiPanelPlacement() {
+  const widgetRect = nafiWidget.getBoundingClientRect();
+  const panelRect = nafiPanel.getBoundingClientRect();
+  const padding = 12;
+  const panelHeight = nafiPanel.hidden
+    ? Math.min(520, Math.max(0, window.innerHeight - 192))
+    : panelRect.height;
+  const panelWidth = nafiPanel.hidden
+    ? Math.min(340, window.innerWidth - padding * 2)
+    : panelRect.width;
+  const alignLeft = widgetRect.left < window.innerWidth / 2;
+  let left = widgetRect.left;
+  let top = widgetRect.top;
+  if (!nafiPanel.hidden) {
+    if (alignLeft) {
+      left = Math.min(left, window.innerWidth - panelWidth - padding);
+    } else {
+      left = Math.max(left, panelWidth - widgetRect.width + padding);
+    }
+    const belowMax = window.innerHeight - panelHeight - 70 - padding;
+    const aboveMin = panelHeight + 30;
+    if (top > belowMax && top < aboveMin) {
+      top =
+        top - belowMax <= aboveMin - top
+          ? belowMax
+          : aboveMin;
+    }
+  }
+  if (left !== widgetRect.left || top !== widgetRect.top) {
+    nafiWidget.style.left = `${left}px`;
+    nafiWidget.style.top = `${top}px`;
+    nafiWidget.style.right = "auto";
+    nafiWidget.style.bottom = "auto";
+  }
+  nafiWidget.classList.toggle(
+    "nafi-panel-align-left",
+    alignLeft,
+  );
+  nafiWidget.classList.toggle(
+    "nafi-panel-below",
+    top < panelHeight + 30,
+  );
+}
+
+function moveNafiWidget(left, top) {
+  const padding = 12;
+  const maxLeft = Math.max(
+    padding,
+    window.innerWidth - nafiWidget.offsetWidth - padding,
+  );
+  const maxTop = Math.max(
+    padding,
+    window.innerHeight - nafiWidget.offsetHeight - padding,
+  );
+  nafiWidget.style.left = `${Math.max(padding, Math.min(left, maxLeft))}px`;
+  nafiWidget.style.top = `${Math.max(padding, Math.min(top, maxTop))}px`;
+  nafiWidget.style.right = "auto";
+  nafiWidget.style.bottom = "auto";
+  updateNafiPanelPlacement();
+}
+
+function startNafiDrag(event) {
+  const isToggle = event.currentTarget === nafiToggle;
+  if (
+    event.button !== 0 ||
+    (isToggle && !nafiPanel.hidden) ||
+    event.target.closest(".nafi-close")
+  ) {
+    return;
+  }
+  const widgetRect = nafiWidget.getBoundingClientRect();
+  nafiDragState = {
+    pointerId: event.pointerId,
+    startX: event.clientX,
+    startY: event.clientY,
+    left: widgetRect.left,
+    top: widgetRect.top,
+    moved: false,
+  };
+  event.currentTarget.setPointerCapture(event.pointerId);
+}
+
+function moveNafiDrag(event) {
+  if (!nafiDragState || nafiDragState.pointerId !== event.pointerId) return;
+  const deltaX = event.clientX - nafiDragState.startX;
+  const deltaY = event.clientY - nafiDragState.startY;
+  if (!nafiDragState.moved && Math.hypot(deltaX, deltaY) < 6) return;
+  nafiDragState.moved = true;
+  nafiWidget.classList.add("is-dragging");
+  moveNafiWidget(nafiDragState.left + deltaX, nafiDragState.top + deltaY);
+  event.preventDefault();
+}
+
+function finishNafiDrag(event) {
+  if (!nafiDragState || nafiDragState.pointerId !== event.pointerId) return;
+  if (nafiDragState.moved) {
+    nafiSuppressClick = true;
+    nafiWidget.classList.remove("is-dragging");
+    setTimeout(() => {
+      nafiSuppressClick = false;
+    }, 100);
+  }
+  nafiDragState = null;
+}
+
+nafiToggle.addEventListener("pointerdown", startNafiDrag);
+nafiHead.addEventListener("pointerdown", startNafiDrag);
+window.addEventListener("pointermove", moveNafiDrag);
+window.addEventListener("pointerup", finishNafiDrag);
+window.addEventListener("pointercancel", finishNafiDrag);
+nafiToggle.addEventListener(
+  "click",
+  (event) => {
+    if (!nafiSuppressClick) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    nafiSuppressClick = false;
+  },
+  true,
+);
+
+window.addEventListener("resize", () => {
+  if (nafiWidget.style.left || nafiWidget.style.top) {
+    const widgetRect = nafiWidget.getBoundingClientRect();
+    moveNafiWidget(widgetRect.left, widgetRect.top);
+    return;
+  }
+  updateNafiPanelPlacement();
+});
 
 /* Ouverture/fermeture : UNIQUEMENT au clic (jamais automatique) */
 nafiToggle.addEventListener("click", () => {
   nafiPanel.hidden = !nafiPanel.hidden;
   nafiToggle.setAttribute("aria-expanded", String(!nafiPanel.hidden));
   nafiToggle.classList.toggle("hidden", !nafiPanel.hidden);
+  updateNafiPanelPlacement();
   if (!nafiPanel.hidden) nafiText.focus();
 });
 nafiClose.addEventListener("click", () => {
