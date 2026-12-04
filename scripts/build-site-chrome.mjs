@@ -351,15 +351,15 @@ function addSiteIntro(html, isEnglish) {
   )
     .replace(
       /(href="css\/site-header\.css)(?:\?v=[^"]*)?"/g,
-      '$1?v=20261128-0014"',
+      '$1?v=20261204-0001"',
     )
     .replace(
       /(src="js\/site-header\.js)(?:\?v=[^"]*)?"/g,
-      '$1?v=20261128-0003"',
+      '$1?v=20261204-0001"',
     )
     .replace(
       /(src="js\/chatbot\.js)(?:\?v=[^"]*)?"/g,
-      '$1?v=20261128-0007"',
+      '$1?v=20261204-0001"',
     );
 }
 
