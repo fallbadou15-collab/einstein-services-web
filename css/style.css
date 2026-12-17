@@ -1744,6 +1744,11 @@ a.btn[href$="contact-en.html"]:hover {
   transform: translateY(-5px);
   box-shadow: 0 16px 36px rgba(20, 112, 180, 0.13);
 }
+.partner-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
 .partner-card h4 {
   color: var(--navy);
   font-size: 1rem;
@@ -2634,6 +2639,9 @@ img {
   border-radius: 50%;
   object-fit: cover;
   object-position: center 42%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 @keyframes nafiPulse {
   0%,

@@ -1,0 +1,12 @@
+RewriteEngine On
+Options -Indexes
+DirectoryIndex index.html
+
+# The assets directory and the partners page share the "partenaires" name.
+# The clean partners URL must explicitly serve the HTML page.
+RewriteRule ^partenaires/?$ /partenaires.html [R=302,L,NC]
+
+# Serve the matching HTML file when a clean URL is requested.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+?)/?$ $1.html [L,NC]

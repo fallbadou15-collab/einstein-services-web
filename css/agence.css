@@ -123,12 +123,26 @@
   gap: 1rem;
 }
 
+.agency-tour-launch {
+  margin-top: 0.75rem;
+}
+
+.agency-streetview-link {
+  margin: 0.75rem 0 0 0.5rem;
+}
+
 .agency-office-gallery figure {
   aspect-ratio: 4 / 3;
   margin: 0;
   overflow: hidden;
   border-radius: var(--radius);
   background: var(--cream);
+  cursor: zoom-in;
+}
+
+.agency-office-gallery figure:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
 }
 
 .agency-office-gallery img {
@@ -136,6 +150,212 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 240ms ease;
+}
+
+.agency-office-gallery figure:hover img {
+  transform: scale(1.04);
+}
+
+.agency-tour {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: min(100vw, 1440px);
+  max-width: none;
+  height: min(94dvh, 960px);
+  max-height: none;
+  margin: auto;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  background: #101923;
+  color: #fff;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+}
+
+.agency-tour[open] {
+  display: grid;
+}
+
+.agency-tour::backdrop {
+  background: rgba(3, 10, 18, 0.88);
+  backdrop-filter: blur(5px);
+}
+
+.agency-tour-header,
+.agency-tour-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.agency-tour-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+}
+
+.agency-tour-count {
+  flex: 0 0 auto;
+  color: #d7e2ee;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.agency-tour-stage {
+  position: relative;
+  display: grid;
+  min-height: 0;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #070c12;
+}
+
+.agency-tour-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center;
+  transition: transform 80ms linear;
+  user-select: none;
+  -webkit-user-drag: none;
+  touch-action: none;
+  cursor: zoom-in;
+}
+
+.agency-tour-stage {
+  cursor: grab;
+  touch-action: none;
+}
+
+.agency-tour-stage:active {
+  cursor: grabbing;
+}
+
+.agency-tour-controls {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(0.5rem, 2vw, 1rem);
+  z-index: 3;
+  display: flex;
+  gap: 0.35rem;
+  transform: translateX(-50%);
+  padding: 0.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(7, 12, 18, 0.82);
+  backdrop-filter: blur(8px);
+}
+
+.agency-tour-control {
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.agency-tour-control:hover,
+.agency-tour-control:focus-visible {
+  background: var(--orange);
+  outline: none;
+}
+
+.agency-tour-control:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.agency-tour-nav,
+.agency-tour-close {
+  display: inline-grid;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: rgba(10, 22, 34, 0.82);
+  color: #fff;
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.agency-tour-nav:hover,
+.agency-tour-close:hover {
+  background: var(--orange);
+}
+
+.agency-tour-nav:focus-visible,
+.agency-tour-close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.agency-tour-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.agency-tour-nav-prev,
+.agency-tour-nav-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.agency-tour-nav-prev {
+  left: clamp(0.5rem, 2vw, 1.25rem);
+}
+
+.agency-tour-nav-next {
+  right: clamp(0.5rem, 2vw, 1.25rem);
+}
+
+.agency-tour-caption {
+  min-width: 0;
+  margin: 0;
+  color: #e5edf5;
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .agency-tour {
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    padding: 0.75rem;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .agency-tour-footer {
+    align-items: flex-start;
+  }
+
+  .agency-tour-nav,
+  .agency-tour-close {
+    width: 40px;
+    height: 40px;
+  }
+
+  .agency-tour-caption {
+    font-size: 0.9rem;
+  }
 }
 
 @media (max-width: 700px) {

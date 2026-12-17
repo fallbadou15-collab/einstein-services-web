@@ -182,8 +182,8 @@ const NAFI_ENGLISH_REPLIES = [
 const NAFI_HTML = `
 <div id="nafiWidget" aria-live="polite">
   <div class="nafi-panel" id="nafiPanel" role="dialog" aria-label="${NAFI_IS_ENGLISH ? "Chat with Nafi" : "Discussion avec Nafi"}" hidden>
-    <div class="nafi-head">
-      <div class="nafi-avatar" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" /></div>
+    <div class="nafi-head" title="${NAFI_IS_ENGLISH ? "Drag here to move Nafi" : "Faites glisser ici pour déplacer Nafi"}">
+      <div class="nafi-avatar" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" draggable="false" /></div>
       <div>
         <strong>Nafi</strong>
         <small>${NAFI_IS_ENGLISH ? "Einstein Services assistant — online" : "Assistante Einstein Services — en ligne"}</small>
@@ -204,8 +204,8 @@ const NAFI_HTML = `
       <button type="submit" aria-label="${NAFI_IS_ENGLISH ? "Send" : "Envoyer"}">➤</button>
     </form>
   </div>
-  <button class="nafi-toggle" id="nafiToggle" aria-label="${NAFI_IS_ENGLISH ? "Open chat with Nafi" : "Ouvrir le chat avec Nafi"}" aria-expanded="false" aria-controls="nafiPanel">
-    <span class="nafi-toggle-portrait" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" /></span>
+  <button class="nafi-toggle" id="nafiToggle" title="${NAFI_IS_ENGLISH ? "Drag to move Nafi" : "Faites glisser pour déplacer Nafi"}" aria-label="${NAFI_IS_ENGLISH ? "Open chat with Nafi" : "Ouvrir le chat avec Nafi"}" aria-expanded="false" aria-controls="nafiPanel">
+    <span class="nafi-toggle-portrait" aria-hidden="true"><img src="img/student-black-graduate-felipegregate.jpg" alt="" draggable="false" /></span>
   </button>
 </div>`;
 
